@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>项目事项管理</title>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">📋</div>
+      <div>
+        <div class="brand-name">项目事项管理</div>
+        <div class="brand-sub">Team Task Board</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#/tasks" data-nav="tasks"><span class="ico">✅</span>事项清单</a>
+      <a href="#/archive" data-nav="archive"><span class="ico">🗄️</span>已归档</a>
+      <a href="#/notify" data-nav="notify"><span class="ico">🔔</span>通知<span class="badge" id="nav-notify-badge" hidden></span></a>
+      <a href="#/reqs" data-nav="reqs"><span class="ico">📑</span>需求清单</a>
+      <a href="#/docs" data-nav="docs"><span class="ico">📁</span>资料文件</a>
+      <a href="#/stats" data-nav="stats"><span class="ico">📊</span>工作统计</a>
+      <a href="#/faq" data-nav="faq"><span class="ico">📢</span>公告</a>
+      <a href="#/forms" data-nav="forms"><span class="ico">🧾</span>灵活表单</a>
+      <a href="#/settings" data-nav="settings"><span class="ico">⚙️</span>参数设置</a>
+      <a href="#/users" data-nav="users" id="nav-users"><span class="ico">👤</span>用户管理</a>
+    </nav>
+    <div class="side-foot">
+      <div id="side-user"></div>
+      <button class="side-link" id="btn-data" type="button">💾 数据文件 <span class="file-chip s-none" id="file-status">未关联文件</span></button>
+      <button class="side-link" id="btn-seed" type="button" style="display:none">🔄 恢复示例数据</button>
+      <button class="side-link danger" id="btn-clear" type="button" style="display:none">🗑️ 清空全部数据</button>
+      <div class="muted tiny" id="side-hint">本地存储 · 支持 JSON 自动保存</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <h1 id="page-title">事项清单</h1>
+      <div class="topbar-actions" id="topbar-actions"></div>
+    </header>
+    <section class="view" id="view"></section>
+  </main>
+</div>
+
+<!-- 登录 -->
+<div class="login-mask" id="login-mask" hidden>
+  <div class="login-card">
+    <div class="login-logo">📋</div>
+    <h2>项目事项管理</h2>
+    <p class="muted tiny" style="margin-bottom:18px">登录后管理项目事项与需求</p>
+    <div class="field"><label>用户名</label><input id="login-user" autocomplete="username" placeholder="请输入用户名"/></div>
+    <div class="field"><label>密码</label><input id="login-pwd" type="password" autocomplete="current-password" placeholder="请输入密码"/></div>
+    <div class="login-err" id="login-err"></div>
+    <button class="btn primary login-btn" id="login-btn" type="button">登录</button>
+    <div class="muted tiny login-hint" id="login-hint">默认超级用户：admin / password</div>
+  </div>
+</div>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="modal-mask" hidden>
+  <div class="modal" id="modal"></div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="js/data.js"></script>
+<script src="js/csv.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/sync.js"></script>
+<script src="js/user.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
