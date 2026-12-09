@@ -1,0 +1,3382 @@
+{
+  "app": "task-manager",
+  "version": 2,
+  "savedAt": 1796809915094,
+  "data": {
+    "savedAt": 1796809915094,
+    "users": [
+      {
+        "id": "u_admin",
+        "username": "admin",
+        "salt": "lxuueqxtmx5p7xdq",
+        "passwordHash": "67a8749464e5c438",
+        "role": "admin",
+        "createdAt": 1796190118334
+      },
+      {
+        "id": "u_mx5q5rej27x3",
+        "username": "Lina",
+        "salt": "d3u6qhf4mx5q5rej",
+        "passwordHash": "986e7b610845b014",
+        "role": "user",
+        "desc": "",
+        "createdAt": 1796191696891
+      },
+      {
+        "id": "u_mx72l4kmmxku",
+        "username": "zhangsan",
+        "salt": "v02ef2eymx72l4km",
+        "passwordHash": "8f795d1e98e79117",
+        "role": "user",
+        "desc": "",
+        "createdAt": 1796273035366
+      }
+    ],
+    "options": {
+      "modules": [
+        "用户与权限",
+        "任务清单",
+        "已归档",
+        "通知",
+        "需求点清单",
+        "资料文件",
+        "工作统计",
+        "公告",
+        "灵活表单",
+        "参数设置",
+        "数据管理",
+        "多人协同",
+        "通用体验",
+        "逾期催收",
+        "楼盘信息",
+        "其他",
+        "预警管理"
+      ],
+      "categories": [
+        "需求",
+        "功能缺陷",
+        "需求维护",
+        "新增需求"
+      ],
+      "contacts": [
+        "赵四",
+        "钱五",
+        "孙二",
+        "李一",
+        "信息科技部门"
+      ],
+      "projects": [
+        "贷款一期",
+        "任务管理",
+        "风险控制"
+      ],
+      "projectModules": {
+        "任务管理": [
+          "多人协同",
+          "用户与权限",
+          "任务清单",
+          "通知",
+          "已归档",
+          "需求点清单",
+          "资料文件",
+          "工作统计",
+          "公告",
+          "灵活表单",
+          "参数设置",
+          "数据管理",
+          "通用体验"
+        ],
+        "贷款一期": [
+          "逾期催收",
+          "楼盘信息",
+          "其他"
+        ],
+        "风险控制": [
+          "预警管理"
+        ]
+      },
+      "archiveChecks": [
+        "已完成业务验证",
+        "查无问题，无需修复"
+      ],
+      "archiveChecksMin": 1,
+      "trackPresets": [
+        "进度正常推进中",
+        "问题已定位，正在修复",
+        "等待客户反馈"
+      ]
+    },
+    "tasks": [
+      {
+        "id": "t_mxfm5fk8gjm5",
+        "createdBy": "admin",
+        "createdAt": 1796789624840,
+        "updatedAt": 1796792208433,
+        "doneAt": null,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mxfm5fk816z8",
+            "kind": "create",
+            "text": "创建事项",
+            "author": "admin",
+            "time": 1796789624840
+          }
+        ],
+        "todos": [],
+        "code": "TASK-0018",
+        "title": "确认客户风险标签问题",
+        "desc": "该客户和共同借款人没有逾期，但是打了“不良”标签，需要修复",
+        "assignee": "zhangsan",
+        "project": "贷款一期",
+        "module": "逾期催收",
+        "category": "功能缺陷",
+        "contact": "李一",
+        "workload": "",
+        "priority": "mid",
+        "status": "todo",
+        "launchDate": "",
+        "planStart": "2026-12-09",
+        "due": "2026-12-16"
+      },
+      {
+        "id": "t_mxeilxiw0q7w",
+        "createdBy": "admin",
+        "createdAt": 1796723209976,
+        "updatedAt": 1796723209976,
+        "doneAt": null,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mxeilxiw7j3x",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796723209976
+          }
+        ],
+        "todos": [],
+        "code": "TMR-113",
+        "title": "导出 CSV",
+        "desc": "按当前筛选结果导出",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "已归档",
+        "category": "需求",
+        "contact": "钱五",
+        "workload": "",
+        "priority": "mid",
+        "status": "todo",
+        "launchDate": "",
+        "planStart": "2026-12-01",
+        "due": "2026-12-31"
+      },
+      {
+        "id": "t_mxcpqtjxi77w",
+        "createdBy": "admin",
+        "createdAt": 1796614263069,
+        "updatedAt": 1796614281977,
+        "doneAt": null,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mxcpqtjxxvg9",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796614263069
+          },
+          {
+            "id": "tk_mxcpr2b5sm87",
+            "kind": "status",
+            "text": "状态切换为测试中",
+            "author": "admin",
+            "time": 1796614274417,
+            "status": "测试中"
+          }
+        ],
+        "todos": [],
+        "code": "TMR-103",
+        "title": "角色权限区分",
+        "desc": "普通用户与超级用户差异化展示：用户管理、批量删除、批量导入、数据操作、公告删除等仅超级用户可见",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "用户与权限",
+        "category": "需求维护",
+        "contact": "钱五",
+        "workload": "",
+        "priority": "high",
+        "status": "testing",
+        "launchDate": "",
+        "planStart": "2026-12-01",
+        "due": "2026-12-31",
+        "trackRemindAt": 1796723620436
+      },
+      {
+        "id": "t_mxcoxk98nx25",
+        "createdBy": "admin",
+        "createdAt": 1796612897996,
+        "updatedAt": 1796721381059,
+        "doneAt": 1796721756127,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mxcoxk98l93x",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796612897996
+          },
+          {
+            "id": "tk_mxcsiyvtn662",
+            "kind": "status",
+            "text": "状态切换为处理中",
+            "author": "admin",
+            "time": 1796618935577,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mxehiqbnyzrx",
+            "kind": "status",
+            "text": "状态变更为：测试中",
+            "author": "admin",
+            "time": 1796721381059,
+            "status": "测试中"
+          },
+          {
+            "id": "tk_mxehqrq7vsia",
+            "kind": "note",
+            "text": "已终止。终止原因：属于新需求，延至下期再做",
+            "author": "Lina",
+            "time": 1796721756127
+          }
+        ],
+        "todos": [],
+        "code": "P-YJ-098",
+        "title": "风险排查预警",
+        "desc": "客户",
+        "assignee": "Lina",
+        "project": "风险控制",
+        "module": "预警管理",
+        "category": "需求",
+        "contact": "孙二",
+        "workload": "",
+        "priority": "mid",
+        "status": "terminated",
+        "launchDate": "",
+        "planStart": "2026-12-07",
+        "due": "2026-12-14"
+      },
+      {
+        "id": "t_mxcotzm5asjh",
+        "createdBy": "admin",
+        "createdAt": 1796612731277,
+        "updatedAt": 1796721302533,
+        "doneAt": null,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mxcotzm58a5k",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796612731277
+          },
+          {
+            "id": "tk_mxd2rogeqvdv",
+            "kind": "note",
+            "text": "问题已定位，因为上游码表变动了，所以需要修改这边的映射加工。正在修复",
+            "author": "zhangsan",
+            "time": 1796636138126
+          },
+          {
+            "id": "tk_mxd2sxvw8yvv",
+            "kind": "status",
+            "text": "状态切换为处理中",
+            "author": "zhangsan",
+            "time": 1796636197004,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mxehbxhpt7af",
+            "kind": "note",
+            "text": "整理测试语句和命令",
+            "author": "zhangsan",
+            "time": 1796721063757
+          },
+          {
+            "id": "tk_mxehh1qdizbs",
+            "kind": "status",
+            "text": "状态变更为：待投产",
+            "author": "zhangsan",
+            "time": 1796721302533,
+            "status": "待投产"
+          }
+        ],
+        "todos": [],
+        "code": "TMR-112",
+        "title": "归档筛选与搜索",
+        "desc": "支持项目、功能模块、处理人、状态筛选及关键词搜索，支持一键清空筛选",
+        "assignee": "zhangsan",
+        "project": "任务管理",
+        "module": "已归档",
+        "category": "需求",
+        "contact": "李一",
+        "workload": "",
+        "priority": "mid",
+        "status": "touchan",
+        "launchDate": "",
+        "planStart": "2026-12-01",
+        "due": "2026-12-31"
+      },
+      {
+        "id": "t_mxcn01ahsyzq",
+        "createdBy": "admin",
+        "createdAt": 1796609654153,
+        "updatedAt": 1796613359159,
+        "doneAt": null,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mxcn01ahlk43",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796609654153
+          },
+          {
+            "id": "tk_mxcnl7jipqsn",
+            "kind": "note",
+            "text": "找客户取改造清单",
+            "author": "admin",
+            "time": 1796610642030
+          },
+          {
+            "id": "tk_mxcp4imeit6n",
+            "kind": "note",
+            "text": "等待客户反馈",
+            "author": "zhangsan",
+            "time": 1796613222470
+          },
+          {
+            "id": "tk_mxcp5nadpm5m",
+            "kind": "note",
+            "text": "与客户对数验证改造后数据准确性",
+            "author": "zhangsan",
+            "time": 1796613275173
+          }
+        ],
+        "code": "TASK-0017",
+        "title": "迁移改造",
+        "desc": "总行要求，所有数据库需要切换为国内生产的数据库，在2026年10月前需要完成改造",
+        "assignee": "zhangsan",
+        "project": "贷款一期",
+        "module": "逾期催收",
+        "category": "需求维护",
+        "contact": "赵四",
+        "workload": "",
+        "priority": "mid",
+        "status": "todo",
+        "launchDate": "",
+        "planStart": "2026-12-07",
+        "due": "2026-12-14",
+        "todos": [],
+        "trackRemindAt": 1796723620436
+      },
+      {
+        "id": "t_mxclmevk1t6g",
+        "createdBy": "admin",
+        "createdAt": 1796607338960,
+        "updatedAt": 1796723402997,
+        "doneAt": null,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mxclmevk499k",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796607338960
+          },
+          {
+            "id": "tk_mxei69tueom9",
+            "kind": "note",
+            "text": "问题已定位，正在修复",
+            "author": "zhangsan",
+            "time": 1796722479426
+          }
+        ],
+        "code": "TASK-0016",
+        "title": "任务清单按钮点击无效",
+        "desc": "任务清单按钮点击无效，没有反应",
+        "assignee": "zhangsan",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "功能缺陷",
+        "contact": "赵四",
+        "workload": "",
+        "priority": "mid",
+        "status": "todo",
+        "launchDate": "",
+        "planStart": "2026-12-01",
+        "due": "2026-12-14",
+        "todos": []
+      },
+      {
+        "id": "t_mx8rv209wyhe",
+        "createdBy": "admin",
+        "createdAt": 1796375955177,
+        "updatedAt": 1796614138125,
+        "doneAt": 1796721439046,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mx8rv209abt5",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796375955177
+          },
+          {
+            "id": "tk_mxcpiot9dugu",
+            "kind": "note",
+            "text": "确认边界值问题",
+            "author": "Lina",
+            "time": 1796613883677
+          },
+          {
+            "id": "tk_mxcpmdmupgwq",
+            "kind": "status",
+            "text": "状态切换为处理中",
+            "author": "admin",
+            "time": 1796614055814,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mxcpo3q7hnoc",
+            "kind": "note",
+            "text": "交给测试组测试",
+            "author": "Lina",
+            "time": 1796614136287
+          },
+          {
+            "id": "tk_mxehjz2e9vp8",
+            "kind": "note",
+            "text": "已完成。已完成业务验证",
+            "author": "Lina",
+            "time": 1796721439046
+          }
+        ],
+        "code": "TMR-104",
+        "title": "TMR-104 任务列表",
+        "desc": "展示未归档任务：标题、描述、处理人、项目、功能模块、问题分类、需求联系人、优先级、工作量、截止日期、状态、最后编辑时间",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "需求维护",
+        "contact": "李一",
+        "workload": 3,
+        "priority": "high",
+        "status": "done",
+        "launchDate": "2026-12-07",
+        "planStart": "2026-12-01",
+        "due": "2026-12-31",
+        "todos": []
+      },
+      {
+        "id": "t_mx8qlhmfevma",
+        "createdBy": "admin",
+        "createdAt": 1796373829239,
+        "updatedAt": 1796373829239,
+        "doneAt": 1796374773303,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mx8qlhmf2qmz",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796373829239
+          },
+          {
+            "id": "tk_mx8r5q2f8612",
+            "kind": "note",
+            "text": "已完成。已完成业务验证",
+            "author": "admin",
+            "time": 1796374773303
+          }
+        ],
+        "code": "TMR-111",
+        "title": "TMR-111 归档列表",
+        "desc": "已完成/已终止任务自动移入，样式与任务清单一致，无删除线",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "已归档",
+        "category": "需求",
+        "contact": "赵四",
+        "workload": 7,
+        "priority": "high",
+        "status": "done",
+        "launchDate": "2026-12-03",
+        "planStart": "2026-12-01",
+        "due": "2026-12-31",
+        "todos": []
+      },
+      {
+        "id": "t_mx8prvn3e4tt",
+        "createdBy": "admin",
+        "createdAt": 1796372447727,
+        "updatedAt": 1796792330892,
+        "doneAt": null,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mx8prvn36deu",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796372447727
+          },
+          {
+            "id": "tk_mx8qo0hophbg",
+            "kind": "status",
+            "text": "状态切换为处理中",
+            "author": "zhangsan",
+            "time": 1796373947004,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx8rcuy7e712",
+            "kind": "note",
+            "text": "问题已定位，正在修复",
+            "author": "admin",
+            "time": 1796375106223
+          },
+          {
+            "id": "tk_mxfjmcqugzbf",
+            "kind": "status",
+            "text": "状态变更为：测试中",
+            "author": "admin",
+            "time": 1796785375494,
+            "status": "测试中"
+          },
+          {
+            "id": "tk_mxfjqixbfu3w",
+            "kind": "note",
+            "text": "已告知客户验证系统功能，等待客户反馈",
+            "author": "admin",
+            "time": 1796785570127
+          },
+          {
+            "id": "tk_mxfm7peidqnf",
+            "kind": "note",
+            "text": "与业务讨论具体细节，完善报表逻辑",
+            "author": "admin",
+            "time": 1796789730906
+          },
+          {
+            "id": "tk_mxfnqqvldcxx",
+            "kind": "note",
+            "text": "配置测试环境",
+            "author": "zhangsan",
+            "time": 1796792298897
+          }
+        ],
+        "title": "通用轻量工具",
+        "desc": "如果不想写复杂 SQL，可以考虑用 Python 小工具自动解析 DDL 中的外键依赖。例如 ddl2data 或 SeedForge 这类工具，原理是读取建表语句或数据库元数据，构建外键依赖图，先造父表再造子表，并自动让子表的外键引用已生成的父表主键。不过它们对国产数据库的直连支持可能有限，可以导出为通用 SQL/CSV 再导入目标库。",
+        "assignee": "zhangsan",
+        "project": "贷款一期",
+        "module": "逾期催收",
+        "category": "功能缺陷",
+        "contact": "钱五",
+        "workload": "",
+        "priority": "mid",
+        "status": "testing",
+        "launchDate": "",
+        "due": "2026-12-11",
+        "code": "TASK-0001",
+        "planStart": "",
+        "todos": [],
+        "trackRemindAt": 1796723544365
+      },
+      {
+        "id": "t_mx8kytrwt3j5",
+        "createdBy": "admin",
+        "createdAt": 1796364373820,
+        "updatedAt": 1796369030627,
+        "doneAt": 1796369044347,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mx8kytrwswub",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796364373820
+          },
+          {
+            "id": "tk_mx8l1uwvxzxt",
+            "kind": "status",
+            "text": "状态切换为处理中",
+            "author": "Lina",
+            "time": 1796364515263,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx8n936qtsl1",
+            "kind": "status",
+            "text": "更新状态为测试中",
+            "author": "admin",
+            "time": 1796368211810,
+            "status": "测试中"
+          },
+          {
+            "id": "tk_mx8nqmznt4su",
+            "kind": "status",
+            "text": "更新状态为待投产",
+            "author": "admin",
+            "time": 1796369030627,
+            "status": "待投产"
+          }
+        ],
+        "title": "TMR-110 导入 CSV",
+        "desc": "仅超级用户；表头别名兼容、编码自适应（UTF-8/GBK）、导入前预览确认、提供下载模板",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "需求",
+        "contact": "李一",
+        "workload": 1,
+        "priority": "mid",
+        "status": "done",
+        "launchDate": "2026-12-04",
+        "due": "2026-12-11",
+        "code": "TASK-0002",
+        "planStart": "",
+        "todos": []
+      },
+      {
+        "id": "t_mx8dra0o62d4",
+        "createdBy": "Lina",
+        "createdAt": 1796352264312,
+        "updatedAt": 1796365431910,
+        "doneAt": 1796367993392,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mx8dra0otl5y",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "Lina",
+            "time": 1796352264312
+          },
+          {
+            "id": "tk_mx8glm935otk",
+            "kind": "status",
+            "text": "状态切换为处理中",
+            "author": "admin",
+            "time": 1796357039079,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx8l7nggi2yd",
+            "kind": "note",
+            "text": "问题已定位。因为上游数据表有误，待上游数据表修正后再查看",
+            "author": "Lina",
+            "time": 1796364785536
+          },
+          {
+            "id": "tk_mx8n4enks89v",
+            "kind": "note",
+            "text": "查无问题，无需修复",
+            "author": "Lina",
+            "time": 1796367993392
+          },
+          {
+            "id": "tk_mx8n4enk0r2j",
+            "kind": "status",
+            "text": "状态切换为已完成",
+            "author": "Lina",
+            "time": 1796367993392,
+            "status": "已完成"
+          }
+        ],
+        "title": "催收余额有误",
+        "desc": "贷款65000008291的余额有误，应为34855.91",
+        "assignee": "Lina",
+        "project": "贷款一期",
+        "module": "逾期催收",
+        "category": "功能缺陷",
+        "contact": "钱五",
+        "workload": 0.5,
+        "priority": "mid",
+        "status": "done",
+        "launchDate": "2026-12-04",
+        "due": "2026-12-11",
+        "code": "TASK-0003",
+        "planStart": "",
+        "todos": []
+      },
+      {
+        "id": "t_mx8cq03n3k8w",
+        "createdBy": "admin",
+        "createdAt": 1796350525187,
+        "updatedAt": 1796353912557,
+        "doneAt": 1796353938037,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mx8cq03n5co7",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796350525187
+          },
+          {
+            "id": "tk_mx8e7bhze142",
+            "kind": "note",
+            "text": "进度正常推进中",
+            "author": "admin",
+            "time": 1796353012727
+          },
+          {
+            "id": "tk_mx8e9r3km2j8",
+            "kind": "note",
+            "text": "问题已定位，正在修复",
+            "author": "admin",
+            "time": 1796353126256
+          },
+          {
+            "id": "tk_mx8eq6jvf0do",
+            "kind": "status",
+            "text": "状态切换为测试中",
+            "author": "admin",
+            "time": 1796353892779,
+            "status": "测试中"
+          },
+          {
+            "id": "tk_mx8eqf99hgdj",
+            "kind": "status",
+            "text": "状态切换为待投产",
+            "author": "admin",
+            "time": 1796353904061,
+            "status": "待投产"
+          },
+          {
+            "id": "tk_mx8eqkg9pps7",
+            "kind": "note",
+            "text": "等待客户反馈",
+            "author": "admin",
+            "time": 1796353910794
+          },
+          {
+            "id": "tk_mx8er5h1pq2g",
+            "kind": "note",
+            "text": "已完成业务验证",
+            "author": "admin",
+            "time": 1796353938037
+          },
+          {
+            "id": "tk_mx8er5h1h7wb",
+            "kind": "status",
+            "text": "状态切换为已完成",
+            "author": "admin",
+            "time": 1796353938037,
+            "status": "已完成"
+          }
+        ],
+        "title": "TMR-141 项目-功能模块关联",
+        "desc": "每个项目可配置关联的功能模块；任务/需求编辑选择项目后，功能模块下拉只显示关联模块；项目字段位于功能模块之前",
+        "assignee": "zhangsan",
+        "project": "任务管理",
+        "module": "参数设置",
+        "category": "需求",
+        "contact": "钱五",
+        "workload": 3,
+        "priority": "mid",
+        "status": "done",
+        "launchDate": "2026-12-04",
+        "due": "2026-12-11",
+        "code": "TASK-0004",
+        "planStart": "",
+        "todos": []
+      },
+      {
+        "id": "t_mx7ar6y94rlo",
+        "createdBy": "admin",
+        "createdAt": 1796286755313,
+        "updatedAt": 1796348211949,
+        "doneAt": 1796369461922,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mx7ar6y988y7",
+            "kind": "create",
+            "text": "创建任务",
+            "author": "admin",
+            "time": 1796286755313
+          },
+          {
+            "id": "tk_mx8bcf71xzbu",
+            "kind": "status",
+            "text": "状态切换为测试中",
+            "author": "admin",
+            "time": 1796348211950,
+            "status": "测试中"
+          }
+        ],
+        "title": "TMR-108 生成任务（需求联动）",
+        "desc": "从需求点预填生成任务弹窗，保存后回写关联；已完成需求生成任务时问题分类自动为「需求维护」",
+        "assignee": "zhangsan",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "需求",
+        "contact": "孙二",
+        "workload": 2,
+        "priority": "mid",
+        "status": "done",
+        "launchDate": "2026-12-04",
+        "due": "2026-12-10",
+        "code": "TASK-0005",
+        "planStart": "",
+        "todos": []
+      },
+      {
+        "id": "t_mx73768b8kz1",
+        "createdBy": "admin",
+        "createdAt": 1796274063947,
+        "updatedAt": 1796287289152,
+        "doneAt": 1796287313774,
+        "remarks": [
+          {
+            "id": "rk_mx7b35v2ooro",
+            "text": "已完成业务验证",
+            "author": "zhangsan",
+            "time": 1796287313774
+          }
+        ],
+        "tracks": [
+          {
+            "id": "tk_mx73768bi44w",
+            "kind": "create",
+            "text": "创建的任务",
+            "author": "admin",
+            "time": 1796274063947
+          },
+          {
+            "id": "tk_mx73dayg57fu",
+            "kind": "status",
+            "text": "状态切换为处理中",
+            "author": "admin",
+            "time": 1796274350008,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx73f6of8fpf",
+            "kind": "note",
+            "text": "测试",
+            "author": "admin",
+            "time": 1796274437775,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx73ghlslnju",
+            "kind": "note",
+            "text": "现在切换为测试状态",
+            "author": "admin",
+            "time": 1796274498592,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx75f4dsfg7j",
+            "kind": "note",
+            "text": "这是什么",
+            "author": "admin",
+            "time": 1796277794032,
+            "status": "测试中"
+          },
+          {
+            "id": "tk_mx75f4dss5by",
+            "kind": "status",
+            "text": "状态切换为待投产",
+            "author": "admin",
+            "time": 1796277794032,
+            "status": "待投产"
+          },
+          {
+            "id": "tk_mx7b35v2zyru",
+            "kind": "status",
+            "text": "状态切换为已完成",
+            "author": "zhangsan",
+            "time": 1796287313774,
+            "status": "已完成"
+          }
+        ],
+        "title": "楼盘均价不对问题",
+        "desc": "楼盘均价不对问题",
+        "assignee": "zhangsan",
+        "project": "贷款一期",
+        "module": "楼盘信息",
+        "category": "功能缺陷",
+        "contact": "李一",
+        "workload": 1,
+        "priority": "mid",
+        "status": "done",
+        "launchDate": "2026-12-03",
+        "due": "2026-12-10",
+        "planStart": "",
+        "code": "TASK-0006",
+        "todos": []
+      },
+      {
+        "id": "t_mx72u5batqbo",
+        "createdBy": "admin",
+        "createdAt": 1796273456230,
+        "updatedAt": 1796273456230,
+        "doneAt": 1796277865044,
+        "remarks": [
+          {
+            "id": "rk_mx75gn6cvsm7",
+            "text": "已完成业务验证",
+            "author": "admin",
+            "time": 1796277865044
+          }
+        ],
+        "tracks": [
+          {
+            "id": "tk_mx72u5ba3jn2",
+            "kind": "create",
+            "text": "创建的任务",
+            "author": "admin",
+            "time": 1796273456230
+          },
+          {
+            "id": "tk_mx75gn6cpoq4",
+            "kind": "status",
+            "text": "状态切换为已完成",
+            "author": "admin",
+            "time": 1796277865044,
+            "status": "已完成"
+          }
+        ],
+        "title": "TMR-109 导出 CSV",
+        "desc": "全部字段导出 CSV（UTF-8 BOM，Excel 可直接打开）",
+        "assignee": "zhangsan",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "需求",
+        "contact": "孙二",
+        "workload": 2,
+        "priority": "mid",
+        "status": "done",
+        "launchDate": "2026-12-03",
+        "due": "2026-12-10",
+        "planStart": "",
+        "code": "TASK-0007",
+        "todos": []
+      },
+      {
+        "id": "t_mx72lmz5vgnu",
+        "createdBy": "admin",
+        "createdAt": 1796273059217,
+        "updatedAt": 1796273059217,
+        "doneAt": 1796274789535,
+        "remarks": [
+          {
+            "id": "rk_mx73mq3j0afu",
+            "text": "已完成业务验证",
+            "author": "admin",
+            "time": 1796274789535
+          }
+        ],
+        "tracks": [
+          {
+            "id": "tk_mx72lmz59rb7",
+            "kind": "create",
+            "text": "创建的任务",
+            "author": "admin",
+            "time": 1796273059217
+          },
+          {
+            "id": "tk_mx73mq3jiq53",
+            "kind": "status",
+            "text": "状态切换为已完成",
+            "author": "admin",
+            "time": 1796274789535,
+            "status": "已完成"
+          }
+        ],
+        "title": "TMR-104 任务列表",
+        "desc": "展示未归档任务：标题、描述、处理人、项目、功能模块、问题分类、需求联系人、优先级、工作量、截止日期、状态、最后编辑时间",
+        "assignee": "zhangsan",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "需求",
+        "contact": "赵四",
+        "workload": 0.5,
+        "priority": "high",
+        "status": "done",
+        "launchDate": "2026-12-03",
+        "due": "2026-12-10",
+        "planStart": "",
+        "code": "TASK-0008",
+        "todos": []
+      },
+      {
+        "id": "t_mx6z00xxhnlc",
+        "createdBy": "admin",
+        "createdAt": 1796267012037,
+        "updatedAt": 1796267241622,
+        "doneAt": 1796369487047,
+        "remarks": [],
+        "tracks": [
+          {
+            "id": "tk_mx6z00xx30mh",
+            "kind": "create",
+            "text": "创建的任务",
+            "author": "admin",
+            "time": 1796267012037
+          },
+          {
+            "id": "tk_mx6z3eefsf66",
+            "kind": "status",
+            "text": "状态切换为处理中",
+            "author": "admin",
+            "time": 1796267169447,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx6z470uo20v",
+            "kind": "note",
+            "text": "测试一下，现在的界面不好看",
+            "author": "admin",
+            "time": 1796267206542,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx6z4sj9y9mv",
+            "kind": "note",
+            "text": "现在显示什么状态",
+            "author": "admin",
+            "time": 1796267234421,
+            "status": "处理中"
+          },
+          {
+            "id": "tk_mx6z4y3aumi1",
+            "kind": "status",
+            "text": "状态切换为测试中",
+            "author": "admin",
+            "time": 1796267241622,
+            "status": "测试中"
+          },
+          {
+            "id": "tk_mx8o0f5zu19l",
+            "kind": "note",
+            "text": "查无问题，无需修复",
+            "author": "admin",
+            "time": 1796369487047
+          },
+          {
+            "id": "tk_mx8o0f5z8rcj",
+            "kind": "status",
+            "text": "更新状态为已完成",
+            "author": "admin",
+            "time": 1796369487047,
+            "status": "已完成"
+          }
+        ],
+        "title": "TMR-107 任务筛选",
+        "desc": "按处理人、项目、功能模块、状态筛选；按最后编辑时间/优先级/截止时间排序（升/降序）；搜索任务/联系人；筛选条件按用户独立记忆",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "需求",
+        "contact": "赵四",
+        "workload": "",
+        "priority": "mid",
+        "status": "done",
+        "launchDate": "2026-12-04",
+        "due": "2026-12-10",
+        "planStart": "2026-12-03",
+        "trackRemindAt": 1796349082038,
+        "code": "TASK-0009",
+        "todos": []
+      },
+      {
+        "id": "t_mx5ya71ny5o0",
+        "createdBy": "admin",
+        "createdAt": 1796205340715,
+        "updatedAt": 1796266882938,
+        "doneAt": 1796354048323,
+        "remarks": [
+          {
+            "id": "rk_mx5ycyypdz4t",
+            "text": "该问题不好处理，需要推迟投产",
+            "author": "admin",
+            "time": 1796205470209
+          }
+        ],
+        "title": "TMR-105 新建/编辑任务",
+        "desc": "弹窗编辑全部字段；未填写的下拉框显示红色提示；截止日期默认当前日期+7天；点窗口外不关闭",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "需求",
+        "contact": "赵四",
+        "workload": "",
+        "priority": "high",
+        "status": "terminated",
+        "launchDate": "",
+        "due": "2026-12-09",
+        "tracks": [
+          {
+            "id": "tk_mx6yx9bu3p9j",
+            "kind": "note",
+            "text": "这是什么",
+            "author": "admin",
+            "time": 1796266882938,
+            "status": "待办"
+          },
+          {
+            "id": "tk_mx8etikjkkqo",
+            "kind": "note",
+            "text": "终止原因：业务说不做，放在下一期做",
+            "author": "admin",
+            "time": 1796354048323
+          },
+          {
+            "id": "tk_mx8etikj3re9",
+            "kind": "status",
+            "text": "状态切换为已终止",
+            "author": "admin",
+            "time": 1796354048323,
+            "status": "已终止"
+          }
+        ],
+        "trackRemindAt": 1796349082038,
+        "code": "TASK-0010",
+        "planStart": "",
+        "todos": []
+      },
+      {
+        "id": "t_mx5y9w3oqctc",
+        "createdBy": "admin",
+        "createdAt": 1796205326532,
+        "updatedAt": 1796205326532,
+        "doneAt": 1796205519493,
+        "remarks": [
+          {
+            "id": "rk_mx5ye0zpuwcz",
+            "text": "终止原因：本期不做该功能",
+            "author": "admin",
+            "time": 1796205519493
+          }
+        ],
+        "title": "TMR-106 任务状态流转",
+        "desc": "待办/处理中/测试中/待投产/已完成/已终止；标记已完成或已终止时弹窗确认，已完成需补全除备注外全部字段，已终止仅需终止原因",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "任务清单",
+        "category": "需求",
+        "contact": "赵四",
+        "workload": "",
+        "priority": "high",
+        "status": "terminated",
+        "launchDate": "",
+        "due": "2026-12-09",
+        "tracks": [],
+        "code": "TASK-0011",
+        "planStart": "",
+        "todos": []
+      },
+      {
+        "id": "t_mx5y9ix2uykh",
+        "createdBy": "admin",
+        "createdAt": 1796205309446,
+        "updatedAt": 1796373336738,
+        "doneAt": 1796375785301,
+        "remarks": [],
+        "title": "TMR-103 角色权限区分",
+        "desc": "普通用户与超级用户差异化展示：用户管理、批量删除、批量导入、数据操作、公告删除等仅超级用户可见",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "用户与权限",
+        "category": "需求",
+        "contact": "钱五",
+        "workload": "",
+        "priority": "high",
+        "status": "terminated",
+        "launchDate": "",
+        "due": "2026-12-09",
+        "tracks": [
+          {
+            "id": "tk_mx8rrexhurc8",
+            "kind": "note",
+            "text": "已终止。终止原因：下期再做",
+            "author": "admin",
+            "time": 1796375785301
+          }
+        ],
+        "trackRemindAt": 1796349082038,
+        "code": "TASK-0012",
+        "planStart": "2026-12-04",
+        "todos": []
+      },
+      {
+        "id": "t_mx5y98jj0icx",
+        "createdBy": "admin",
+        "createdAt": 1796205295999,
+        "updatedAt": 1796205295999,
+        "doneAt": 1796284471150,
+        "remarks": [
+          {
+            "id": "rk_mx79e8havd9y",
+            "text": "查无问题，无需修复",
+            "author": "admin",
+            "time": 1796284471150
+          }
+        ],
+        "title": "TMR-102 用户管理",
+        "desc": "超级用户可新增/编辑/删除用户、设置角色（超级用户/普通用户）、重置密码",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "用户与权限",
+        "category": "需求",
+        "contact": "赵四",
+        "workload": 0.2,
+        "priority": "high",
+        "status": "done",
+        "launchDate": "2026-12-03",
+        "due": "2026-12-09",
+        "tracks": [
+          {
+            "id": "tk_mx79e8haczkf",
+            "kind": "status",
+            "text": "状态切换为已完成",
+            "author": "admin",
+            "time": 1796284471150,
+            "status": "已完成"
+          }
+        ],
+        "code": "TASK-0013",
+        "planStart": "",
+        "todos": []
+      },
+      {
+        "id": "t_mx5qkbga8wdx",
+        "createdBy": "admin",
+        "createdAt": 1796192376058,
+        "updatedAt": 1796205171183,
+        "doneAt": 1796205179106,
+        "remarks": [
+          {
+            "id": "rk_mx5y6qcidjbw",
+            "text": "查无问题，无需修复",
+            "author": "admin",
+            "time": 1796205179106
+          }
+        ],
+        "title": "客户贷款信息问题",
+        "desc": "700928192客户有贷款，但界面没有显示相关贷款信息",
+        "assignee": "Lina",
+        "project": "贷款一期",
+        "module": "多人协同",
+        "category": "需求",
+        "contact": "钱五",
+        "workload": 0.25,
+        "priority": "mid",
+        "status": "done",
+        "launchDate": "2026-12-02",
+        "due": "2026-12-09",
+        "tracks": [],
+        "code": "TASK-0014",
+        "planStart": "",
+        "todos": []
+      },
+      {
+        "id": "t_mx5q77dkw2xl",
+        "createdBy": "admin",
+        "createdAt": 1796191764248,
+        "updatedAt": 1796191821246,
+        "doneAt": 1796191828777,
+        "remarks": [
+          {
+            "id": "rk_mx5q8l61ty0x",
+            "text": "已完成业务验证",
+            "author": "admin",
+            "time": 1796191828777
+          }
+        ],
+        "title": "TMR-101 用户登录",
+        "desc": "用户名+密码登录，加盐哈希存储，会话保存在 sessionStorage，关闭浏览器后需重新登录",
+        "assignee": "Lina",
+        "project": "任务管理",
+        "module": "用户与权限",
+        "category": "需求",
+        "contact": "孙二",
+        "workload": 1.5,
+        "priority": "high",
+        "status": "done",
+        "launchDate": "2026-12-02",
+        "due": "2026-12-09",
+        "tracks": [],
+        "code": "TASK-0015",
+        "planStart": "",
+        "todos": []
+      }
+    ],
+    "notifications": [
+      {
+        "id": "n_mxfm5fk87xbq",
+        "type": "assign",
+        "text": "新事项「确认客户风险标签问题」已指派给 zhangsan",
+        "time": 1796789624840,
+        "readBy": [
+          "u_mx72l4kmmxku"
+        ],
+        "hiddenBy": [],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxfjmcqudodh",
+        "type": "status",
+        "text": "「通用轻量工具」状态变更为：测试中",
+        "time": 1796785375494,
+        "readBy": [
+          "u_mx72l4kmmxku"
+        ],
+        "hiddenBy": [],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxfgz2l0oecl",
+        "type": "due",
+        "text": "提醒：「通用轻量工具」将于 2 天后截止，当前状态：处理中",
+        "time": 1796780930004,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "hiddenBy": [],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxeiuq8kaufu",
+        "type": "track",
+        "text": "提醒：任务「迁移改造」已超过 1 天没有更新进度，别忘记持续跟进哦",
+        "time": 1796723620436,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "hiddenBy": [],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxeiuq8kvrbz",
+        "type": "track",
+        "text": "提醒：任务「角色权限区分」已超过 1 天没有更新进度，别忘记持续跟进哦",
+        "time": 1796723620436,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxeit3jhqsbf",
+        "type": "track",
+        "text": "提醒：任务「通用轻量工具」已超过 5 天没有更新进度，别忘记持续跟进哦",
+        "time": 1796723544365,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "hiddenBy": [],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxeilxiwzqdj",
+        "type": "status",
+        "text": "已从需求点「TMR-113 导出 CSV」生成任务，并指派给Lina",
+        "time": 1796723209976,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxeikvnthej0",
+        "type": "faq",
+        "text": "新公告：「密码变更通知」",
+        "time": 1796723160905,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": null,
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxehqrq8w8ie",
+        "type": "status",
+        "text": "「风险排查预警」已终止，移入已归档",
+        "time": 1796721756128,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxehjz2fjjcg",
+        "type": "status",
+        "text": "「TMR-104 任务列表」已完成，移入已归档",
+        "time": 1796721439047,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxehiqbn2np4",
+        "type": "status",
+        "text": "「风险排查预警」状态变更为：测试中",
+        "time": 1796721381059,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxehh1qd9t80",
+        "type": "status",
+        "text": "「归档筛选与搜索」状态变更为：待投产",
+        "time": 1796721302533,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxd2sxvw90f7",
+        "type": "status",
+        "text": "「归档筛选与搜索」状态变更为：处理中",
+        "time": 1796636197004,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcvimc2v1yb",
+        "type": "status",
+        "text": "新表单模板「每日工作量分配」已发布，可前往「灵活表单」填写",
+        "time": 1796623958162,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": null,
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcsiyvty1kf",
+        "type": "status",
+        "text": "「风险排查预警」状态变更为：处理中",
+        "time": 1796618935577,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcpr2b5k6hh",
+        "type": "status",
+        "text": "「角色权限区分」状态变更为：测试中",
+        "time": 1796614274417,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcpqtjx2w15",
+        "type": "status",
+        "text": "已从需求点「TMR-103 角色权限区分」生成任务，并指派给Lina",
+        "time": 1796614263069,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcpmdmutslv",
+        "type": "status",
+        "text": "「TMR-104 任务列表」状态变更为：处理中",
+        "time": 1796614055814,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcoxk98ujko",
+        "type": "status",
+        "text": "已从需求点「P-YJ-098 风险排查预警」生成任务，并指派给Lina",
+        "time": 1796612897996,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcotzm5nn7b",
+        "type": "status",
+        "text": "已从需求点「TMR-112 归档筛选与搜索」生成任务，并指派给zhangsan",
+        "time": 1796612731277,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcn01ahvder",
+        "type": "assign",
+        "text": "新任务「迁移改造」已指派给 zhangsan",
+        "time": 1796609654153,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxcmj86pud1j",
+        "type": "status",
+        "text": "新表单模板「项目情况统计（每周更新）」已发布，可前往「灵活表单」填写",
+        "time": 1796608869937,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "to": null,
+        "adminOnly": false
+      },
+      {
+        "id": "n_mxclmevke810",
+        "type": "assign",
+        "text": "新任务「任务清单按钮点击无效」已指派给 zhangsan",
+        "time": 1796607338960,
+        "readBy": [],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8rv209wgtg",
+        "type": "status",
+        "text": "已从需求点「TMR-104 任务列表」生成任务，并指派给Lina",
+        "time": 1796375955177,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8rrexiy6b5",
+        "type": "status",
+        "text": "「TMR-103 角色权限区分」已终止，移入已归档",
+        "time": 1796375785302,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8r5q2g22zi",
+        "type": "status",
+        "text": "「TMR-111 归档列表」已完成，移入已归档",
+        "time": 1796374773305,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8qo0hoxqy2",
+        "type": "status",
+        "text": "「通用轻量工具」状态变更为：处理中",
+        "time": 1796373947004,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8qlhmfhrvr",
+        "type": "status",
+        "text": "已从需求点「TMR-111 归档列表」生成任务，并指派给Lina",
+        "time": 1796373829239,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8prvn3fyef",
+        "type": "assign",
+        "text": "新任务「通用轻量工具」已指派给 zhangsan",
+        "time": 1796372447727,
+        "readBy": [
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "zhangsan"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8o0f5zbaz9",
+        "type": "status",
+        "text": "「TMR-107 任务筛选」已完成，移入已归档",
+        "time": 1796369487047,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8nqmzn2swd",
+        "type": "status",
+        "text": "「TMR-110 导入 CSV」状态变更为：待投产",
+        "time": 1796369030627,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8n936qk2kr",
+        "type": "status",
+        "text": "「TMR-110 导入 CSV」状态变更为：测试中",
+        "time": 1796368211810,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8n4enlmjnv",
+        "type": "status",
+        "text": "「催收余额有误」已完成，移入已归档",
+        "time": 1796367993393,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8l1uwvlew4",
+        "type": "status",
+        "text": "「TMR-110 导入 CSV」状态变更为：处理中",
+        "time": 1796364515263,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8kytrw6phb",
+        "type": "status",
+        "text": "已从需求点「TMR-110 导入 CSV」生成任务，并指派给Lina",
+        "time": 1796364373820,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8glm938b4n",
+        "type": "status",
+        "text": "「催收余额有误」状态变更为：处理中",
+        "time": 1796357039079,
+        "readBy": [
+          "u_mx5q5rej27x3",
+          "u_admin"
+        ],
+        "hiddenBy": [
+          "u_mx5q5rej27x3",
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "to": [
+          "Lina"
+        ],
+        "adminOnly": false
+      },
+      {
+        "id": "n_mx8etikkm14n",
+        "type": "status",
+        "text": "「TMR-105 新建/编辑任务」已终止，移入已归档",
+        "time": 1796354048324,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      },
+      {
+        "id": "n_mx8er5h23lgs",
+        "type": "status",
+        "text": "「TMR-141 项目-功能模块关联」已完成，移入已归档",
+        "time": 1796353938038,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      },
+      {
+        "id": "n_mx8eqf99h9mj",
+        "type": "status",
+        "text": "「TMR-141 项目-功能模块关联」状态变更为：待投产",
+        "time": 1796353904061,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      },
+      {
+        "id": "n_mx8eq6jv2c6n",
+        "type": "status",
+        "text": "「TMR-141 项目-功能模块关联」状态变更为：测试中",
+        "time": 1796353892779,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      },
+      {
+        "id": "n_mx8dra0og058",
+        "type": "assign",
+        "text": "新任务「催收余额有误」已指派给 Lina",
+        "time": 1796352264312,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ]
+      },
+      {
+        "id": "n_mx8d1dne971k",
+        "type": "status",
+        "text": "「TMR-141 项目-功能模块关联」状态变更为：待投产",
+        "time": 1796351055962,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      },
+      {
+        "id": "n_mx8d12teocot",
+        "type": "status",
+        "text": "「TMR-141 项目-功能模块关联」状态变更为：处理中",
+        "time": 1796351041922,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      },
+      {
+        "id": "n_mx8cxs7roitv",
+        "type": "status",
+        "text": "「TMR-141 项目-功能模块关联」状态变更为：测试中",
+        "time": 1796350888215,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      },
+      {
+        "id": "n_mx8cxiw52s5z",
+        "type": "status",
+        "text": "「TMR-141 项目-功能模块关联」状态变更为：处理中",
+        "time": 1796350876133,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      },
+      {
+        "id": "n_mx8cq03nhqde",
+        "type": "status",
+        "text": "已从需求点「TMR-141 项目-功能模块关联」生成任务，并指派给zhangsan",
+        "time": 1796350525187,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "zhangsan"
+        ]
+      },
+      {
+        "id": "n_mx8bv2k8zhsv",
+        "type": "track",
+        "text": "提醒：任务「TMR-103 角色权限区分」已超过 0.5 天没有更新进度，记得更新哦。",
+        "time": 1796349082040,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ]
+      },
+      {
+        "id": "n_mx8bv2k8grxd",
+        "type": "track",
+        "text": "提醒：任务「TMR-105 新建/编辑任务」已超过 0.5 天没有更新进度，记得更新哦。",
+        "time": 1796349082040,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ]
+      },
+      {
+        "id": "n_mx8bv2k7jobe",
+        "type": "track",
+        "text": "提醒：任务「TMR-107 任务筛选」已超过 0.5 天没有更新进度，记得更新哦。",
+        "time": 1796349082039,
+        "readBy": [
+          "u_admin",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": [
+          "Lina"
+        ]
+      },
+      {
+        "id": "n_mx7b35v2fbua",
+        "type": "status",
+        "text": "「楼盘均价不对问题」已完成，移入已归档",
+        "time": 1796287313775,
+        "readBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "hiddenBy": [
+          "u_admin",
+          "u_mx72l4kmmxku",
+          "u_mx5q5rej27x3"
+        ],
+        "to": null
+      }
+    ],
+    "requirements": [
+      {
+        "id": "r_mx5pab4bywtk",
+        "code": "TMR-101",
+        "name": "用户登录",
+        "desc": "用户名+密码登录，加盐哈希存储，会话保存在 sessionStorage，关闭浏览器后需重新登录",
+        "module": "用户与权限",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 30,
+        "status": "dev",
+        "doneDate": "",
+        "remarks": [],
+        "genTaskId": "t_mx5q77dkw2xl",
+        "planStart": "",
+        "planEnd": ""
+      },
+      {
+        "id": "r_mx5pab4bshy1",
+        "code": "TMR-102",
+        "name": "用户管理",
+        "desc": "超级用户可新增/编辑/删除用户、设置角色（超级用户/普通用户）、重置密码",
+        "module": "用户与权限",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 30,
+        "status": "testing",
+        "doneDate": "",
+        "remarks": [],
+        "genTaskId": "t_mx5y98jj0icx",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4beu7a",
+        "code": "TMR-103",
+        "name": "角色权限区分",
+        "desc": "普通用户与超级用户差异化展示：用户管理、批量删除、批量导入、数据操作、公告删除等仅超级用户可见",
+        "module": "用户与权限",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 100,
+        "status": "done",
+        "doneDate": "2026-12-04",
+        "remarks": [
+          {
+            "id": "rk_mxcmuzdf56mv",
+            "text": "已完成业务验证",
+            "by": "admin",
+            "at": 1796609418387
+          }
+        ],
+        "genTaskId": "t_mxcpqtjxi77w",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4ba2xd",
+        "code": "TMR-104",
+        "name": "任务列表",
+        "desc": "展示未归档任务：标题、描述、处理人、项目、功能模块、问题分类、需求联系人、优先级、工作量、截止日期、状态、最后编辑时间",
+        "module": "任务清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 100,
+        "status": "done",
+        "doneDate": "2026-12-07",
+        "remarks": [
+          {
+            "id": "rk_mx8rudjztqql",
+            "text": "已完成业务验证",
+            "by": "admin",
+            "at": 1796375923488
+          }
+        ],
+        "genTaskId": "t_mx8rv209wyhe",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4bckxa",
+        "code": "TMR-105",
+        "name": "新建/编辑任务",
+        "desc": "弹窗编辑全部字段；未填写的下拉框显示红色提示；截止日期默认当前日期+7天；点窗口外不关闭",
+        "module": "任务清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 100,
+        "status": "done",
+        "doneDate": "2026-12-07",
+        "remarks": [],
+        "genTaskId": "t_mx5ya71ny5o0",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4b0gro",
+        "code": "TMR-106",
+        "name": "任务状态流转",
+        "desc": "待办/处理中/测试中/待投产/已完成/已终止；标记已完成或已终止时弹窗确认，已完成需补全除备注外全部字段，已终止仅需终止原因",
+        "module": "任务清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 100,
+        "status": "done",
+        "doneDate": "2026-12-07",
+        "remarks": [],
+        "genTaskId": "t_mx5y9w3oqctc",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4b5gwd",
+        "code": "TMR-107",
+        "name": "任务筛选",
+        "desc": "按处理人、项目、功能模块、状态筛选；按最后编辑时间/优先级/截止时间排序（升/降序）；搜索任务/联系人；筛选条件按用户独立记忆",
+        "module": "任务清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "genTaskId": "t_mx6z00xxhnlc",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4b1a01",
+        "code": "TMR-108",
+        "name": "生成任务（需求联动）",
+        "desc": "从需求点预填生成任务弹窗，保存后回写关联；已完成需求生成任务时问题分类自动为「需求维护」",
+        "module": "任务清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 100,
+        "status": "done",
+        "doneDate": "2026-12-07",
+        "remarks": [
+          {
+            "id": "rk_mxcmvq0tfu8g",
+            "text": "已完成业务验证",
+            "by": "admin",
+            "at": 1796609452925
+          }
+        ],
+        "genTaskId": "t_mx7ar6y94rlo",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4bgkox",
+        "code": "TMR-109",
+        "name": "导出 CSV",
+        "desc": "全部字段导出 CSV（UTF-8 BOM，Excel 可直接打开）",
+        "module": "任务清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "terminated",
+        "doneDate": "",
+        "remarks": [
+          {
+            "text": "终止原因：改为下期再做；置换为其他需求：导入CSV；置换工作量可包含；客户已知悉",
+            "by": "admin",
+            "at": 1796619912590,
+            "id": "rk_mxcv8i236moi"
+          }
+        ],
+        "genTaskId": "t_mx72u5batqbo",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4bf0sp",
+        "code": "TMR-110",
+        "name": "导入 CSV",
+        "desc": "仅超级用户；表头别名兼容、编码自适应（UTF-8/GBK）、导入前预览确认、提供下载模板",
+        "module": "任务清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "genTaskId": "t_mx8kytrwt3j5",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4b1ezr",
+        "code": "TMR-111",
+        "name": "归档列表",
+        "desc": "已完成/已终止任务自动移入，样式与任务清单一致，无删除线",
+        "module": "已归档",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31",
+        "genTaskId": "t_mx8qlhmfevma"
+      },
+      {
+        "id": "r_mx5pab4be8ly",
+        "code": "TMR-112",
+        "name": "归档筛选与搜索",
+        "desc": "支持项目、功能模块、处理人、状态筛选及关键词搜索，支持一键清空筛选",
+        "module": "已归档",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "2026-12-31",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31",
+        "genTaskId": "t_mxcotzm5asjh"
+      },
+      {
+        "id": "r_mx5pab4bb6ms",
+        "code": "TMR-113",
+        "name": "导出 CSV",
+        "desc": "按当前筛选结果导出",
+        "module": "已归档",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31",
+        "genTaskId": "t_mxeilxiw0q7w"
+      },
+      {
+        "id": "r_mx5pab4brtwm",
+        "code": "TMR-114",
+        "name": "批量删除",
+        "desc": "全选/取消全选，超级用户批量删除",
+        "module": "已归档",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "low",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4bv2ll",
+        "code": "TMR-115",
+        "name": "通知中心",
+        "desc": "任务指派、状态变更、需求/公告更新、表单发布/关闭/重新开放等自动通知",
+        "module": "通知",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4b5cyq",
+        "code": "TMR-116",
+        "name": "已读与清空",
+        "desc": "全部已读按用户独立；清空通知仅对本人隐藏，不影响他人",
+        "module": "通知",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4bbyyn",
+        "code": "TMR-117",
+        "name": "项目目录视图",
+        "desc": "需求点按项目分目录展示（含未分配项目），每个目录显示需求数、完成数与完成率进度条；目录内可返回",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4b5pdj",
+        "code": "TMR-118",
+        "name": "需求点编辑",
+        "desc": "编号、名称、说明、项目、功能模块（随项目联动）、优先级、预计工作量、进度、处理人、备注（追加式，含填写人与时间）",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4bo7ar",
+        "code": "TMR-119",
+        "name": "需求状态流转",
+        "desc": "待开发/开发中/测试中/已完成/已终止；选已完成弹窗确认且进度自动100%；选已终止弹窗填写终止原因，可勾选「置换为其他需求」（必填置换功能点）、「置换工作量可包含」「客户已知悉」，结果合并为一条备注",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cyk5l",
+        "code": "TMR-120",
+        "name": "已终止限制",
+        "desc": "已终止需求不可再生成任务；普通用户不可编辑和删除（超管不受限）",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cw9ab",
+        "code": "TMR-121",
+        "name": "进度条显示",
+        "desc": "列表以进度条+百分比显示进度",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cpg7z",
+        "code": "TMR-122",
+        "name": "生成任务按钮",
+        "desc": "已生成过任务的需求按钮显示绿色标识；保存任务后自动关联",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4crvpu",
+        "code": "TMR-123",
+        "name": "筛选与搜索",
+        "desc": "目录内按模块、状态、优先级筛选及关键词搜索；筛选按用户独立记忆",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4ck57x",
+        "code": "TMR-124",
+        "name": "导出/导入 CSV",
+        "desc": "目录页导出全部、项目内导出本项目（文件名带项目名）；导入仅超级用户，项目内导入自动归入当前项目；表头含处理人、备注列",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c2bk2",
+        "code": "TMR-125",
+        "name": "批量删除",
+        "desc": "超管全选批量删除",
+        "module": "需求点清单",
+        "project": "任务管理",
+        "assignee": "Lina",
+        "priority": "low",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cpsvz",
+        "code": "TMR-126",
+        "name": "资料管理",
+        "desc": "类型：网页（URL）、文件（本地/共享路径）、文本（多行文字）、表单（灵活表单归档）；网页/文件点击名称跳转，文本点击查看全文",
+        "module": "资料文件",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cef4x",
+        "code": "TMR-127",
+        "name": "搜索",
+        "desc": "按名称、文本内容、链接模糊搜索，支持中文输入法",
+        "module": "资料文件",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c8r4r",
+        "code": "TMR-128",
+        "name": "表单归档",
+        "desc": "灵活表单关闭后可保存为只读快照资料（传统表格展示，含提交人/提交时间），重复归档更新快照；支持导出 CSV；仅超管可删除；普通用户无编辑/删除按钮",
+        "module": "资料文件",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c9epg",
+        "code": "TMR-129",
+        "name": "统计看板",
+        "desc": "任务各状态数量统计、需求完成率、成员任务分布等汇总卡片",
+        "module": "工作统计",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "low",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cnntq",
+        "code": "TMR-130",
+        "name": "公告列表",
+        "desc": "原常见问题改版：标题+内容折叠展示，显示最后编辑时间，支持标题/内容搜索",
+        "module": "公告",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cv24a",
+        "code": "TMR-131",
+        "name": "新增/编辑",
+        "desc": "弹窗维护标题与内容，更新后自动通知",
+        "module": "公告",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4ccgea",
+        "code": "TMR-132",
+        "name": "CSV 导出导入",
+        "desc": "导出表头「标题，内容」；导入仅超级用户，兼容旧表头「问题/回答」",
+        "module": "公告",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "low",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c5bj1",
+        "code": "TMR-133",
+        "name": "删除权限",
+        "desc": "删除按钮仅超级用户可见并有函数级拦截",
+        "module": "公告",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cgl17",
+        "code": "TMR-134",
+        "name": "模板设计器",
+        "desc": "字段类型：文本框（默认两行高可拖动）、数字（仅数字）、日期（日历选择）、下拉框、单选框、复选框；字段可增删、上移下移；选项用「、」分隔",
+        "module": "灵活表单",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4csvg6",
+        "code": "TMR-135",
+        "name": "复制模板",
+        "desc": "一键复制字段设计生成新模板（标题加副本、记录为空、状态开放）",
+        "module": "灵活表单",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cf2wm",
+        "code": "TMR-136",
+        "name": "记录填写",
+        "desc": "弹窗按字段渲染输入控件；复选框/单选框原生控件与文字对齐平齐；记录可编辑（本人）",
+        "module": "灵活表单",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c0zch",
+        "code": "TMR-137",
+        "name": "记录管理",
+        "desc": "表格展示记录（提交人/提交时间），超50字单元格点击展开/收起；记录删除限本人或超管",
+        "module": "灵活表单",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cuokt",
+        "code": "TMR-138",
+        "name": "CSV 导出导入",
+        "desc": "记录导出 CSV；导入仅超级用户，按字段名匹配列、复选框「、」分隔、数字/日期自动转换，导入前预览确认，提供下载模板",
+        "module": "灵活表单",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cjeiz",
+        "code": "TMR-139",
+        "name": "模板开关",
+        "desc": "关闭后不能再新增/导入记录；重新开放时向成员发送通知",
+        "module": "灵活表单",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c5f49",
+        "code": "TMR-140",
+        "name": "选项维护",
+        "desc": "功能模块、问题分类、需求联系人、项目四类下拉选项维护",
+        "module": "参数设置",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c3357",
+        "code": "TMR-141",
+        "name": "项目-功能模块关联",
+        "desc": "每个项目可配置关联的功能模块；任务/需求编辑选择项目后，功能模块下拉只显示关联模块；项目字段位于功能模块之前",
+        "module": "参数设置",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "genTaskId": "t_mx8cq03n3k8w",
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cebls",
+        "code": "TMR-142",
+        "name": "本地存储",
+        "desc": "localStorage 持久化，刷新/关闭浏览器不丢失",
+        "module": "数据管理",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c9yz8",
+        "code": "TMR-143",
+        "name": "数据文件关联",
+        "desc": "选择本地 JSON 文件自动保存（File System Access API）；恢复示例数据、清空全部数据；仅超级用户可见",
+        "module": "数据管理",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4c20dg",
+        "code": "TMR-144",
+        "name": "导入导出",
+        "desc": "JSON 备份下载/恢复兜底方案",
+        "module": "数据管理",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "low",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4cxlqs",
+        "code": "TMR-145",
+        "name": "服务器同步",
+        "desc": "Linux + nginx + Node 零依赖服务：多人实时共享 data.json，编辑防抖自动推送、10秒轮询拉取、版本号冲突保护、自动备份 .bak",
+        "module": "多人协同",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4czz8y",
+        "code": "TMR-146",
+        "name": "部署配置",
+        "desc": "提供 server.js（Node 数据服务）与 nginx.conf（静态资源+API 反代）部署方案，支持 file:// 本地模式自动回退",
+        "module": "多人协同",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4csxme",
+        "code": "TMR-147",
+        "name": "中文输入兼容",
+        "desc": "全部搜索框支持中文输入法组词，组词期间不刷新列表、不重建输入框",
+        "module": "通用体验",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "high",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4ch1tf",
+        "code": "TMR-148",
+        "name": "筛选独立记忆",
+        "desc": "任务清单/已归档/需求点/公告/资料文件的筛选与搜索词按用户独立保存在本地，互不影响",
+        "module": "通用体验",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "mid",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mx5pab4ckfs1",
+        "code": "TMR-149",
+        "name": "界面状态",
+        "desc": "弹窗点击外部不关闭、操作 toast 提示、空态引导、响应式布局",
+        "module": "通用体验",
+        "project": "任务管理",
+        "assignee": "zhangsan",
+        "priority": "low",
+        "workload": 5,
+        "progress": 0,
+        "status": "todo",
+        "doneDate": "",
+        "remarks": [],
+        "planStart": "2026-12-01",
+        "planEnd": "2026-12-31"
+      },
+      {
+        "id": "r_mxcowh14317h",
+        "remarks": [],
+        "code": "P-YJ-098",
+        "name": "风险排查预警",
+        "desc": "客户",
+        "module": "预警管理",
+        "project": "风险控制",
+        "assignee": "Lina",
+        "priority": "mid",
+        "workload": "",
+        "status": "dev",
+        "progress": 0,
+        "planStart": "",
+        "planEnd": "",
+        "doneDate": "",
+        "genTaskId": "t_mxcoxk98nx25"
+      }
+    ],
+    "docs": [
+      {
+        "id": "d_mx8davm6eix6",
+        "name": "测试",
+        "type": "text",
+        "url": "",
+        "content": "- 第一点\n- 第二点",
+        "createdAt": 1796351499150,
+        "createdBy": "Lina"
+      },
+      {
+        "id": "d_mx5pje4r8cs0",
+        "name": "编织工具需求",
+        "type": "text",
+        "url": "",
+        "content": "# 编织笔记软件 · 产品设计文档\n\n> 版本 v0.9（内容设计阶段）｜ 2026-11-03  \n> 状态：内容完善中，代码未开始\n\n---\n\n## 一、产品定位\n\n一款面向手工编织爱好者的**结构化笔记工具**，核心解决四个痛点：\n\n1. 编织方法散落在各处（书籍截图、聊天记录、网页），格式不统一，回头查起来费劲；\n2. 看到别人分享的好方法，复制粘贴过来乱糟糟，还要手动重新排版；\n3. 编到一半放下，过几个月捡起来不记得织到哪一行、改过什么；\n4. 起针数、花样重复次数每次都要拿草稿纸算，容易算错。\n\n**设计原则：**\n\n- 记录要快：默认模板 + 一键填空，30 秒能存一条笔记；\n- 格式要统一：所有笔记都遵循同一份《编织笔记标准格式》，方便查找、分享、机器解析；\n- 计算要可信：所有计算器都给出计算过程，不让用户\"盲信结果\"；\n- 离线可用：本地优先存储，分享功能为增强项。\n\n---\n\n## 二、功能模块总览\n\n| 模块    | 编号 | 核心能力                     |\n| ----- | -- | ------------------------ |\n| 笔记编辑器 | M1 | 快速记录编织方法（模板化、结构化）        |\n| 分享与导入 | M2 | 链接分享 / 链接识别导入 / 粘贴文本智能整理 |\n| 针法库   | M3 | 针法收录、分类、快速查找             |\n| 编织日志  | M4 | 单次编织项目的进行时记录             |\n| 针数计算器 | M5 | 起针数、花样排花、加减针计算           |\n\n模块间关系：\n\n```\n        ┌────────────┐\n        │  针法库 M3  │◄─── 笔记中可引用针法\n        └─────┬──────┘\n              │ 引用\n┌─────────────▼───────────────┐        ┌─────────────┐\n│       笔记编辑器 M1          │◄──────►│  分享导入 M2 │\n│  （编织方法的\"静态档案\"）      │  生成/  │ （链接+文本）│\n└─────────────┬───────────────┘  解析   └─────────────┘\n              │ \"开始编织\"一键创建\n┌─────────────▼───────────────┐        ┌─────────────┐\n│       编织日志 M4            │───────►│ 针数计算器 M5 │\n│  （编织过程的\"动态记录\"）      │  调用   │（起针/排花） │\n└─────────────────────────────┘        └─────────────┘\n```\n\n---\n\n## 三、《编织笔记标准格式》（全产品的数据核心）\n\n所有笔记（无论手写、导入、分享）都整理为以下统一结构。这是 M1 的模板、M2 的整理目标格式、也是链接分享时的编码格式。\n\n```\n# 作品名（必填）\n## 基本信息\n- 类型：毛衣 / 围巾 / 帽子 / 袜子 / 披肩 / 玩偶 / 其他\n- 难度：入门 ★ / 初级 ★★ / 中级 ★★★ / 高级 ★★★★\n- 用时预估：__ 小时\n- 原作者 / 来源：\n## 原链接\n- 笔记来源链接（原文出处，点击可跳转阅读；导入/分享时自动带上）\n## 线材与工具\n- 线材：品牌 + 材质 + 线重（如：5股牛奶棉 100g/220m）\n- 用线量：约 __ g / __ m\n- 棒针 / 钩针：__ 号（mm）\n- 辅助工具：记号扣、缝衣针、麻花针……\n## 密度（标准格式：10cm 见方）\n- 横密：__ 针 / 10cm\n- 纵密：__ 行 / 10cm\n## 针数与尺寸\n- 成品尺寸：宽 __ cm × 长 __ cm\n- 起针数：__ 针（片织 / 环织）\n- 花样排花：花样A（__ 针 × __ 组）+ 边针 __ 针\n## 编织步骤\n1. 起针：……（可挂针数：116 针）\n2. 第 1～20 行：……（可挂针法：长尾起针、单罗纹；针数：116 针）\n3. 换针 / 收袖笼：……\n（每一步可附带针法引用（带图解符号）、针数、图解图片）\n## 针法引用\n- 用到针法：下针、挂针、左上二并一……（点击跳转针法库）\n## 备注\n- 注意事项、改编心得、纠错记录\n```\n\n**要点：**\n\n- 每个字段可选填，但**字段名和顺序固定**，这是\"按指定格式整理\"的基准；\n- 步骤支持纯文本 + 图片 + 针法符号引用三种粒度；\n- 保存后自动生成\"摘要卡\"（作品名 + 类型 + 难度 + 首图），用于列表展示和分享卡片。\n\n---\n\n## 四、功能模块详细设计\n\n### M1 笔记编辑器 —— 快速记录编织方法\n\n**1. 模板化新建**\n\n- 选择作品类型（毛衣/围巾/帽子…）→ 自动带出该类型常用字段（如毛衣自动有\"袖笼减针\"字段，围巾没有）；\n- 支持从已有笔记\"复制一份再改\"，二改别人的版型最常用。\n\n**2. 快捷输入**\n\n- 步骤行内快捷符号：`k`→下针、`p`→上针、`yo`→挂针、`k2tog`→右上二并一……输入后自动转为中文针法名并可跳转针法库；\n- 行数范围输入：输入\"1-20\"直接生成\"第 1～20 行\"步骤块；\n- **部件小标题**：多部件作品（玩偶的\"头部\"\"耳朵\"、毛衣的\"前后片\"\"袖子\"）可在步骤间插入部件标题，标题可选添加；详情、长图、标准格式纯文本都按部件分组展示，分享导入时 `【头部】`、`## 头部`、`部件：头部` 均自动识别为标题；\n- **组合键盘**：在任意一步点「＋ 选针法」即同时挂到本步骤（显示为标签）并加入整篇针法引用——所有步骤的组合键盘都可用，无需每步重复添加；点进步骤文本框即出现\"数字+针法\"组合键盘——左侧为数字与常用标点（左右括号、顿号、逗号、句号、空格、退格），右侧为「针」「行」快捷词与整篇针法，每个针法有「中文名」和「字母符号」两个键都可点选插入（如「短针」显示为「短针」+「SC」两个键），光标处持续插入，点外部自动收起；\n- **步骤拖动排序**：按住每个步骤块（含部件小标题）左上角的 ⋮⋮ 把手可拖动调整顺序，鼠标与触屏均支持，松手后自动重新编号；\n- **紧凑步骤块**：「＋ 图片」与「＋ 选针法」「＋ 针数」同行（小按钮），步骤块高度大幅降低；详情页每个步骤为单行显示——序号 + 行号徽标 + 针数徽标 + 步骤文本同行。\n\n**3. 图片与图解**\n\n- 每一步可插入照片或图解截图，支持裁剪和标注（画圈、箭头）；\n- 密度、针数等数字字段可拍照记录（存图即可，后续支持 OCR 为加分项，v1 不做）。\n\n**4. 组织方式**\n\n- 笔记列表：按 类型 / 难度 / 最近编辑 / 收藏 筛选；\n- 支持标签（自定义，如\"送妈妈的\"\"秋冬款\"）；\n- 全文搜索（覆盖标题、步骤、备注、标签）。\n\n### M2 分享与导入 —— 链接自动识别 + 智能整理\n\n**三种导入途径：**\n\n**途径 A：软件内分享链接（无损，推荐）**\n\n- 每条笔记可生成分享链接：`https://…/share?n=<压缩编码的笔记JSON>`\n- 笔记完整内容编码进链接（本地无服务器方案）或存为云端分享 ID（有云服务方案）；\n- 对方打开链接 → 自动识别为标准格式 → 预览 → 一键\"保存到我的笔记\"；\n- 优点：零丢失、格式绝对统一；缺点：链接较长（可接受，编织笔记文本量小，压缩后一般 < 2KB）。\n\n**途径 B：粘贴链接识别（外部来源）**\n\n- 用户粘贴他人分享的链接 → 尝试抓取网页内容 → 提取正文 → 走\"智能整理\"流程；\n- 抓取失败（防爬/需登录）时，引导用户复制正文文本走途径 C。\n\n**途径 C：粘贴文本智能整理（核心兜底，v1 必做）**\n\n- 用户把 anywhere 复制的编织说明（聊天记录、公众号文字、博客段落）粘贴进来；\n- 按《标准格式》做规则解析：\n  - 识别\"起针\"\"起 \\__ 针\"→ 归入【针数与尺寸】；\n  - 识别\"__ 号针/棒针/钩针/用针/用线/材料准备\"→ 归入【线材与工具】；\n  - 识别行号模式\"step X / 第 X 行 / X-X 行 / R1-R5\"→ 归入【编织步骤】并拆分为步骤块；\n    - 一大串没有分行时：支持自定义切割关键词（可多个，X 代表任意数字），或按句号/分号拆分；\n  - 识别针法词表（针法库提供词表）→ 归入【针法引用】并做可点击链接；\n  - 识别\"密度/gauge/10cm / 宽·长·围·深 + cm\"→ 归入【密度】与【针数与尺寸】；\n  - 识别 URL / \"## 原链接\" → 归入【原链接】；\n  - 其余无法归类的行 → 放入【待整理】区，标黄提醒；待整理内容按标点和空格拆成独立词语/短语，\n    点选后选择目标栏目，以追加方式写入对应模块；\n- 整理结果进入\"对照视图\"：左边原文、右边整理后的标准格式，用户逐项确认后入库；\n- **解析失败的行永不丢弃**，全部落入待整理区。\n\n**分享出去的格式：**\n\n- 分享链接（途径 A）；\n- 导出标准格式纯文本（方便发到微信群/小红书，别人再粘贴回来可无损走途径 C）。\n\n### M3 针法库 —— 快速查找针法\n\n**内容结构（每个针法一条记录）：**\n\n```\n- 名称：中文名 + 常用简写符号（如 k2tog / ×）\n- 分类：起针 / 基础针法 / 加针 / 减针 / 收针 / 花样针法 / 特殊技法\n- 适用：棒针 / 钩针\n- 难度星级\n- 文字说明（1～3 步讲清）\n- 图示 / 视频链接（可选）\n- 常见用途备注\n```\n\n**内置种子内容（v1 预置约 60～80 条）：**\n\n- 棒针：长尾起针、单罗纹起针、下针/上针、挂针、左右上二并一、滑针、套收针、伏针收针、单/双罗纹收针、麻花针（C4B/C4F）、德式引返……\n- 钩针：锁针、短针、长针、中长针、引拔针、枣形针、爆米花针、环形起针……\n\n**查找功能：**\n\n- 搜索框：支持中文名、简写符号（输 `k2tog` 也能搜到）、模糊音；\n- 分类树筛选：针种 → 分类 → 难度；\n- 笔记中的针法词自动高亮，点按弹出针法小卡片（说明+图示），无需跳页。\n\n**扩展：** 用户可自建针法记录（含自己的照片笔记），自建针法同样可被笔记引用。\n\n### M4 编织日志 —— 单次编织进行时记录\n\n**一条编织日志的生命周期：** 从某条笔记点\"开始编织\"创建，或独立新建。\n\n```\n编织日志\n├── 关联笔记：雾蓝圆领毛衣（可脱离笔记独立记录）\n├── 状态：未开始 / 进行中 / 暂停 / 已完成 / 弃坑\n├── 我的用料\n│   ├── 实际线材：品牌、色号、批次（记录染色批号防止色差）\n│   └── 用线统计：已用 __ g（手动记录或按织完行数估算）\n├── 我的针数（可不同于原笔记！）\n│   ├── 实际起针数 / 调整说明（\"手紧，起针加了 4 针\"）\n│   └── 调用的计算器记录快照（M5 算完直接存入）\n├── 进度记录（核心）\n│   ├── 当前行数 / 总行数（进度条可视化）\n│   ├── 每次记录：日期 + 织到第几行 + 备注\n│   └── 尺寸抽查：织到 __ 行时量得宽 __ cm（对照密度是否偏离）\n├── 过程照片：随手拍，按日期排列\n└── 问题与改动：在这里发现图解错了 / 改了袖长……\n```\n\n**特色功能：**\n\n- **行数计数器**：日志页大按钮\"+1 行\"，适合边织边点；可设多个计数位（衣身/袖子各一个）；\n- **继续编织卡片**：首页显示\"你上次织到第 38 行\"（附日期），一键继续；\n- **完成后回顾**：完工时自动汇总（用时、用线量、实际密度 vs 笔记密度、改动清单），并可一键把改动写回笔记形成\"修正版 2.0\"。\n\n### M5 针数计算器\n\n**5.1 起针数计算器**  \n输入：成品宽度（cm）、横密（针/10cm）、织法（片织/环织）、花样针数（可选）、边针数（可选）\n\n```\n示例输出：\n基础起针 = 宽度 26cm × 2.6针/cm = 67.6 → 取 68 针\n花样 A 每花样 8 针：68 ÷ 8 = 8.5 组 → 不是整数！\n方案①：调整为 8 组 × 8 = 64 针 + 2 边针 = 66 针（宽约 25.4cm）\n方案②：调整为 9 组 × 8 = 72 针（宽约 27.7cm）\n✔ 建议采用方案①，实际宽度偏差 0.6cm\n```\n\n- 自动检查\"总针数是否为花样针数的整数倍（±边针）\"，不满足时给出±N针的候选项并标出实际宽度差；\n- 给出**完整计算过程**，用户可核对。\n\n**5.2 花样排花计算器**  \n输入：花样重复针数、边针/间隔针、总针数（或目标宽度）  \n输出：最多能排几组、推荐总针数、剩余针数去哪了（\"多出的 3 针建议并入边针\"）。  \n支持多花样拼接（A花样12针 + B花样5针 → 最小重复单元 17 针，自动求提示意）。\n\n**5.3 均匀加减针计算器**  \n输入：当前针数、目标针数、可分配行数  \n输出：每隔几行加/减几针的分配方案（经典\"每 8 行减 2 针，共减 10 次\"式表述），如有余数给出\"首尾行多减一次\"之类的建议。\n\n**5.4 尺寸换算小工具**\n\n- 密度换算：实测 10cm 22针 ↔ 每厘米 2.2 针；\n- 行数↔长度：目标长度 40cm ÷ 纵密 3行/cm = 120 行；\n- 线量估算：按织完面积占成品面积比例 × 参考用线量。\n\n**5.5 圆育克加针计算器**\n输入：领围（cm）、育克结束胸围（cm）、横密、育克可织行数\n输出：领口起针数（取 4 的倍数）、育克结束针数、需加针数；按\"每 4 行加一圈、4 个加针点（左右肩线、前后中）各加 1 针\"的规律给出每圈加针方案，不能整除时给出结束针数的凑整建议与偏差换算，并提示分袖与腋下补针。\n\n**5.6 帽顶减针计算器**\n输入：帽身总针数、分段数（默认 8）、纵密（可选）\n输出：分段方式（记号扣标记）、针数非整除时的凑整建议、每圈每段减 1 针的规律、所需减针圈数、\"减针圈间织 1 圈平针更圆润\"的建议、按纵密换算的帽顶高度，最后剩 seg 针穿线收口。\n\n**计算快照的流转：** 任一计算器算出的完整结果（结论 + 过程行 + 方案）都可以——\n- 📋 一键复制为纯文本；\n- 存入**编织日志**（选择进行中的日志；快照在日志中完整展示并可删除）；\n- 存入**笔记库笔记**（追加到所选笔记的备注，带日期分隔头）。\n\n**所有计算结果可一键\"写入当前编织日志\"，留下计算快照。**\n\n---\n\n## 五、数据结构（初步 Schema）\n\n```jsonc\n// 笔记\n{\n  \"id\": \"note_xxx\",\n  \"title\": \"雾蓝圆领毛衣\",\n  \"type\": \"sweater\",            // sweater/scarf/hat/socks/…\n  \"difficulty\": 3,\n  \"yarn\": { \"brand\": \"\", \"material\": \"\", \"weight\": \"\", \"usage\": \"\" },\n  \"needles\": \"3.5mm\",\n  \"gauge\": { \"stitches\": 22, \"rows\": 30, \"size\": 10 },  // per 10cm\n  \"dimensions\": { \"width\": 52, \"length\": 60 },\n  \"castOn\": { \"count\": 116, \"method\": \"flat\" },          // flat/round\n  \"patternLayout\": [{ \"stitchId\": \"stitch_a\", \"repeat\": 8, \"edge\": 2 }],\n  \"steps\": [\n    { \"rows\": \"1-20\", \"text\": \"单罗纹编织 20 行\", \"stitches\": [\"stitch_x\"], \"images\": [] }\n  ],\n  \"stitchRefs\": [\"stitch_k\", \"stitch_k2tog\"],\n  \"notes\": \"\",\n  \"tags\": [\"秋冬款\"],\n  \"updatedAt\": 0, \"version\": 1\n}\n\n// 针法\n{\n  \"id\": \"stitch_k2tog\",\n  \"name\": \"右上二并一\",\n  \"abbr\": [\"k2tog\", \"∧\"],\n  \"category\": \"decrease\",       // cast-on/stitch/inc/dec/bind-off/pattern/special\n  \"tool\": \"knitting\",           // knitting/crochet\n  \"difficulty\": 2,\n  \"description\": \"…\",\n  \"builtin\": true\n}\n\n// 编织日志\n{\n  \"id\": \"proj_xxx\",\n  \"noteId\": \"note_xxx\",          // 可为空 = 独立记录\n  \"status\": \"in_progress\",\n  \"yarnActual\": { \"brand\": \"\", \"colorLot\": \"\" },\n  \"adjustments\": [{ \"field\": \"castOn\", \"from\": 116, \"to\": 120, \"reason\": \"手紧\" }],\n  \"progress\": { \"currentRow\": 38, \"totalRows\": 210, \"entries\": [{ \"date\": 0, \"row\": 38, \"memo\": \"\" }] },\n  \"calcSnapshots\": [ /* M5 计算快照 */ ],\n  \"photos\": [], \"issues\": []\n}\n```\n\n---\n\n## 六、页面结构（信息架构）\n\n```\n底部/侧边导航（7 个主页面）：\n├── 首页        · 继续编织卡片（最近日志+行数）\n│              · 最近笔记、快捷\"新建笔记/新建日志\"\n├── 笔记库      · 笔记列表（筛选/搜索/标签，卡片统一为纯信息卡，无图片区）\n│              · 笔记详情页（标准格式渲染 + 编辑模式）\n│              · 导入页（贴链接 / 贴文本 → 对照整理视图）\n├── 针法库      · 搜索 + 分类浏览\n│              · 针法详情（说明/图/相关笔记）\n├── 材料库      · 清单表格（名称/类别/规格/价格/库存/备注/编辑）\n│              · 笔记编辑时线材/针号/工具可从材料库多选\n├── 编织日志    · 进度、计数器、改动记录、计算快照\n│              · 关联笔记：弹窗浏览，点「去编辑」才跳转编辑界面\n├── 工具        · 计算器入口（含圆育克/帽顶减针）\n└── 数据        · 导入导出备份（笔记、针法库）\n```\n\n分享流程：笔记详情 → \"分享\" → 生成链接（复制/生成二维码）。\n\n---\n\n## 七、版本规划\n\n### 已实现的迭代记录\n\n**v2.7**：①**按钮阴影与浅色按钮跟随主题强调色**。新增 `--soft-shadow`（普通按钮 hover / 卡片 / 标签 / 导航阴影）、`--primary-glow`（主按钮光晕）、`--link-underline` 与 `--danger-ink / --danger-line / --danger-bg`（危险 / 删除类按钮三色），三套主题各自定义：暖色保持褐调，简洁白为蓝灰阴影 + 蓝色光晕 + **浅蓝删除按钮**（`#E8F0FA` 底、`#21538A` 字），深色为纯黑阴影 + 亮绿光晕 + 绿色调删除按钮（`#25362A` 底、`#A5DDB2` 字）；`.btn:hover` / `.btn.primary` / `.btn.danger` 一律引用变量，不再残留暖褐色。步骤头部的删除 ✕（`icon-btn`）、步骤图解下的「删除」「删除这条记录」等浅色按钮因此都随强调色变化。同时把简洁白 / 深色突出色微调为亮蓝 `#4399f4` / 亮绿 `#209a3c`，光晕、焦点环沿用同色系深浅值保证层次。②**深色主题下黑色图形不再变灰**。图解格子区（编辑器、缩略图、放大图、导出 PNG）恒为纯白底，故 `CHART_ANNO_COLORS` 四色（红 / 黑 / 蓝 / 褐）的 `light` 与 `dark` 统一为同一色值，`chartAnnoColor()` 不再按主题替换；选「黑」在深色主题下仍画 `#2B2B2B` 实心黑（旧逻辑会换成灰白 `#E8E8E8`），SVG 编辑层与导出 PNG 一致。此条覆盖 v2.6「深色主题自动用同色系亮色版」的旧规则。③**步骤中每一小步下不再显示针法**。详情页的 `step-stitches` 区块、编辑页的自动针法 chip、导出长图里每步的针法徽标（`CHIP_H`）全部移除及配套 CSS 清理；笔记级「针法引用」区（编辑页可手动增删、详情页展示）与导出长图文末的「针法说明 / 图解符号」图例保持原样；步骤的针数徽标、＋ 图片、＋ 图解、图解说明不受影响，引用针法仍由步骤文字自动识别。④回归：16 套 jsdom 冒烟共 **660 项断言全绿**，并用真实浏览器补拍简洁白编辑页、深色图解编辑器截图复核。\n\n**v2.6**：①图解「文字与图形」再增 **竖向花括号、带箭头的线、弧线**（共 11 个工具，箭头落在终点，弧线按拖拽方向鼓起，竖括号贴右侧圈一组行），三种都用 `Store.chartAnnoGeom()` 折线几何在 SVG 编辑层 / 导出 PNG / 缩略图 / 放大图 / 长图统一渲染。②针数 / 行数支持选方向：新增「加针在 右侧 / 左侧」「加行在 上方 / 下方」，只在**尺寸变大**时决定空白补在哪一侧，可整体挪动已画图案；**缩小时一律回到智能窗口优先删空白行列**，不会再把已画内容裁掉；文字图形标注的坐标与颜色跟着换算。③删除工具栏「删除选中」按钮；「选中」工具改为：点选后蓝色虚线框 + 两个端点圆点，**拖动整体自由放置、拖端点调整长度**（点标注如文字/记号扣只有整体移动），✕ 把手 / Delete·Backspace / 右键仍能单条删除。④图形颜色新增**红 / 黑 / 蓝 / 褐**四选，默认褐；深色主题自动用同色系亮色版；图形描边由 2 调细到 1.5，导出线宽上限由 2.6 降到 2；针法图解符号加粗（CSS 800、导出 700）。⑤两处画布工具栏的长条操作说明收进 **「？」按钮**，点开才显示帮助浮层（含画针法、加针加行、文字图形、选中、选用针法），Esc 只关帮助层。⑥笔记步骤下移除「＋ 选针法」「＋ 针数」，引用针法与针数改为从步骤文字**自动识别**（手动删除过的记入 `stitchRefsIgnored` 不再冒出），仍保留「＋ 图片」「＋ 图解」与针法引用区的手动补充。⑦主题突出色调整：**简洁白 → 蓝色 `#2F6DB3`、深色 → 绿色 `#79C08A`**（含 `--primary/-deep/-soft`、焦点环与主题预览条）。⑧导出图片颜色跟随当前主题：新增 `Exporter.themePalette()/themeId()`，长图底色 / 文字 / 徽标 / 分隔线、图解标题 / 图例 / 行号、缩略图外围都随主题切换；图解格子区仍保持纯白底，图形标注按所选红黑蓝褐上色。⑨图解列表卡片只保留**「编辑」**按钮（底色改用主题突出色），**删除与导出移入编辑内页**；删除确认后直接返回列表。\n\n**v2.5**：①文字与图形标注可「选中单独删除」——新增「选中」工具，点中某条标注后蓝色高亮并浮出 ✕ 把手，点 ✕ / 工具栏「删除选中」/ Delete·Backspace 键都只删这一条；右键快捷删除保留，切回绘制工具或 Esc 自动取消选中，输入框内打字不会被 Delete 误删；图解编辑器与步骤图解弹窗共用。②「文字与图形」新增两种图形：**记号扣**（点一下即落一个「小圆环 + 扣杆 + 扣夹」的点标注，只有 x/y）与**横向花括号**（按住横向拖出带中间下尖角的下括弧，标出一组针 / 花样区）；两者以纯折线几何 `Store.chartAnnoGeom()` 在 SVG 编辑层、导出 PNG、缩略图、放大图、长图统一渲染，归一化、改尺寸、备份导入导出全部兼容，数据层新增 `CHART_ANNO_POINTS` 区分点标注与两点标注。③编辑中的笔记中途切到别的页面（侧栏 / 返回 / 浏览器前进后退、取消按钮）会弹窗提醒是否保存：**保存并离开 / 不保存，离开 / 继续编辑**；以初次渲染后的表单快照判断是否有改动，弹窗期间不渲染目标页以保住未保存内容，选「继续编辑」把地址栏回滚且不重绘；正常点「保存笔记」提交后跳转不误弹，无改动直接放行，缺作品名时选「保存并离开」会提示补齐并留在编辑页；刷新 / 关标签页另有浏览器原生 `beforeunload` 确认。仅拦截浏览器真实导航产生的 hashchange，脚本主动派发的合成 hashchange 不弹提醒。\n\n**v2.4.1**：修复「图解制作时减小行数会清空画布内容」——旧逻辑改行数时保留最上面 N 行，而编织图解按第 1 行在底边、往上递增来读，从底行开始画的内容在减行时被整块丢掉。新增数据层 `Store.resizeChart(chart,rows,cols)`（就地修改，返回 `{changed,cut,kept,drawn}`）：按已画内容的行列范围选一个连续窗口，加行补在画布顶部、加针补在右侧；减行/减针优先删空白行/空白针，内容放不下时才贴底/贴左裁掉并提示；文字与图形标注按新旧格子坐标换算，跟着格子一起移动，完全跑出新画布的才丢弃。图解编辑器与步骤图解弹窗共用，改尺寸后会提示「已保留 N 格已画内容」，工具栏与新建弹窗同步说明。\n\n**v2.4**：①图解画布（编辑器网格、列表缩略图、导出 PNG、步骤图解画布）统一改为纯白底，网格线改中性浅灰；②调色板分组调整——「基本」改名「图解符号」，擦除按钮从「工具」组挪进该组排在下针/无针之后，选用针法的图解符号紧随其后一整行排完（中间不再有分组标题），工具组取消；③新增「文字与图形」工具组，图解画布可直接输入文字说明、画直线 / 虚线 / 圆形 / 方形：选中工具后点画布写字（独立输入层，不顶掉步骤弹窗）、按住拖动拉出图形、右键点标注删除，工具栏另有「清除标注」；标注以 0..1 归一化坐标存进 `chart.annos`，改针数行数不跑位，图解编辑器与步骤图解弹窗共用；④新增「图解说明」输入框（`chart.tip`），印在导出图解 PNG 标题下方与笔记长图的步骤图解下方；导出图、缩略图、点击放大图都会渲染文字与图形标注，JS 绘制只用通用 Canvas 原语（虚线分段、圆用多边形采样）以兼容缩略图与环境差异。\n\n**v2.3**：①编辑图解前先从针法库「选用针法」——新建图解定尺寸后先弹选用层，工具栏与步骤图解弹窗也随时可调（叠加层，不顶掉底下的弹窗；支持「常用 4 个/全不选/点选」），调色板只显示已选用针法（默认上针、挂针、左上二并一、右上二并一 4 个），旧图解自动从已画格子推导选用列表；②修复擦除按钮文字超出方框（短名称+悬停完整 tip+⌫ 图形，调色板名称省略号兜底、针法名去括号后缀）；③导出图解 PNG 与笔记长图的步骤图解下方、以及点击放大的大图底部，都列出「引用针法图解说明」图例（只列该图实际用到的符号）；④步骤图解下的「🔍 点击放大查看」字样去掉，保留点击放大与悬停缩放提示；⑤Esc 只关闭最上层叠加层，不误关底下的步骤弹窗。\n\n**v2.2**：笔记保存后，详情页/预览弹窗里的步骤图解可点击放大查看——缩略图悬停放大+zoom-in 光标+「🔍 点击放大查看」提示，点开为叠加式大图弹层（不顶掉已打开的预览弹窗），放大倍数按针数自适应（小图解放得更大），弹层底部带「图解名 · N 针 × N 行」尺寸胶囊，点遮罩或 Esc 关闭。\n\n**v2.1**：①针法库每条针法新增「图解符号」字段（画图解时格子里的图形，内置针法带常用默认值：上针▬、挂针○、二并一╱╲、中上三并一∧、滑针∨、扭针〜、麻花✕ 等），编辑针法与自建针法均可修改，编辑框带一排快捷图形按钮，针法详情弹窗与卡片同时显示字母符号+图解符号；②制作图解调色板改为「基本（下针留白/无针灰格）+ 针法符号（来自针法库，可随库修改）+ 工具（擦除）」，图解里用的针法符号一律从针法库选用，格子里以 st:针法id 存储、旧式基本符号 id 保持兼容渲染；③笔记步骤编辑每一步下方新增「＋ 图解」按钮，弹窗小编辑器（针数/行数可调、同一套调色板、点格画/连画/右键擦）画完即嵌进步骤，步骤下显示缩略图与「编辑图解/删除」，笔记详情页与预览弹窗显示图解画布，导出长图把步骤图解圆角居中绘入；④修复备份导入丢失图解（charts）的问题。\n\n**v1.7**：针法库单独导出导入；智能整理保留 R 字母（圈织）；笔记新增编织类型（棒针/钩针）；密度多条记录（含针号）；尺寸多条记录（度量对象可自定义，默认含成品宽/长/胸围/衣长/袖长/头围）；步骤编辑框默认一行高；无图笔记显示纯信息卡片；日志关联笔记快速浏览；导出图修复圆角；新增材料库（笔记线材工具可多选）。\n\n**v2.0**：新增「制作图解」菜单——自由创作棒针编织图解：新建时定针数/行数（1–80，随时可改且保留已画内容），调色板 11 种针法符号（下针留白/上针/挂针/左上二并一/右上二并一/中上三并一/滑针/扭针/麻花/加针/无针灰格）+ 擦除；点格画、按住拖动连画、右键擦除；网格自下而上编号（行号在右、列数每 5 针标注）；格大小三档；自动保存 + 手动保存；列表卡片带缩略图，可导出 PNG（与编辑器同源画布渲染）。底部导航扩为 8 项。\n\n**v1.9**：材料库回到卡片式（显示名称+规格），点卡片弹窗看详情并可编辑/删除，线材类材料可按不同针号录入多条小样密度（针号+横密+纵密）；步骤键盘删除数字/标点栏，只留引用针法按钮（文字数字用系统键盘）；步骤文本框内容超宽可横向滑动；详情页步骤行距两档可切换（宽松/紧凑，导出长图同步适配）；线材与密度合并为一个大项——每条记录=线材+针号+横密+纵密+用线量（可多条），线材/针号可从材料库选，选针号按材料库小样密度自动填充横纵密，辅助工具另起一行；密度/尺寸每行恢复字段字样显示。\n\n**v1.8**：材料库改为清单表格展示（名称/类别/规格/价格/库存/备注/编辑七列），录入弹窗追加价格、库存字段；编织日志关联笔记改为弹窗浏览（点「去编辑」才跳转编辑界面）；笔记编辑线材、针号、工具三处均可从材料库选择，按钮统一显示「选择」；笔记库卡片全部取消上半部分图片展示，统一为纯信息卡。\n\n| 版本            | 范围                                                                           |\n| ------------- | ---------------------------------------------------------------------------- |\n| **v1.0（MVP）** | 笔记模板新建+编辑、标准格式渲染、粘贴文本智能整理（途径C）、针法库内置 60+ 条与搜索、编织日志（行数计数+进度）、起针数/排花计算器、笔记分享链接 |\n| v1.1          | 均匀加减针计算器、尺寸换算、标签体系增强、数据导出备份（JSON/文本）                                         |\n| v1.2          | 图片标注、外部链接抓取（途径B）、OCR 密度识别                                                    |\n| v2.0          | 云同步、社区分享广场、针法视频                                                              |\n\n---\n\n## 八、待确认事项（进入编码前需要拍板）\n\n1. **平台形态**：建议做成 **Web 应用（响应式，手机优先）**，电脑手机都能用；是否需要微信小程序版？\n2. **存储方案**：v1 建议纯本地（localStorage/IndexedDB）+ 手动导出备份；如果想要\"云端分享链接\"和\"多设备同步\"，需要接入云服务（有官方托管方案）。二选一或都要？\n3. **界面风格**：偏好温暖手作风（米色/羊毛色系、圆角卡片）还是简洁工具风？\n4. **针法库种子内容**：先内置棒针为主还是棒针+钩针都放基础条目？\n\n```\n```",
+        "createdAt": 1796190653259,
+        "createdBy": "admin"
+      },
+      {
+        "id": "d_mx5phcs5jysr",
+        "name": "HTML学习网",
+        "type": "web",
+        "url": "https://www.w3school.com.cn/tags/index.asp",
+        "createdAt": 1796190558197
+      }
+    ],
+    "faqs": [
+      {
+        "id": "f_mxeikvnt5r06",
+        "q": "密码变更通知",
+        "a": "测试环境密码已变为XXXXXX",
+        "updatedAt": 1796723160905
+      }
+    ],
+    "_arcSel": [],
+    "forms": [
+      {
+        "id": "fm_mxcvimc2w2im",
+        "title": "每日工作量分配",
+        "desc": "",
+        "fields": [
+          {
+            "id": "fl_mxcvfif2enbh",
+            "type": "select",
+            "label": "任务名称",
+            "options": [
+              "用户登录",
+              "用户管理",
+              "角色权限区分",
+              "任务列表",
+              "新建/编辑任务",
+              "任务状态流转",
+              "任务筛选",
+              "生成任务（需求联动）",
+              "导出 CSV",
+              "导入 CSV",
+              "归档列表",
+              "归档筛选与搜索",
+              "导出 CSV",
+              "批量删除",
+              "通知中心",
+              "已读与清空"
+            ]
+          },
+          {
+            "id": "fl_mxcvftclyc5n",
+            "type": "number",
+            "label": "工作量",
+            "options": []
+          }
+        ],
+        "editors": [],
+        "status": "open",
+        "createdBy": "admin",
+        "createdAt": 1796623958162,
+        "records": [
+          {
+            "id": "fr_mxcvj0hny3gh",
+            "values": {
+              "fl_mxcvfif2enbh": "任务筛选",
+              "fl_mxcvftclyc5n": 5
+            },
+            "createdBy": "admin",
+            "createdAt": 1796623976507,
+            "updatedAt": 1796623976507
+          },
+          {
+            "id": "fr_mxcvj645w71l",
+            "values": {
+              "fl_mxcvfif2enbh": "导出 CSV",
+              "fl_mxcvftclyc5n": 2
+            },
+            "createdBy": "admin",
+            "createdAt": 1796623983797,
+            "updatedAt": 1796623983797
+          },
+          {
+            "id": "fr_mxcvk0w9wu15",
+            "values": {
+              "fl_mxcvfif2enbh": "归档列表",
+              "fl_mxcvftclyc5n": 1.5
+            },
+            "createdBy": "admin",
+            "createdAt": 1796624023689,
+            "updatedAt": 1796624023689
+          },
+          {
+            "id": "fr_mxcx6bzqu6qb",
+            "values": {
+              "fl_mxcvfif2enbh": "任务筛选",
+              "fl_mxcvftclyc5n": 4.5
+            },
+            "createdBy": "admin",
+            "createdAt": 1796626744118,
+            "updatedAt": 1796626744118
+          }
+        ]
+      },
+      {
+        "id": "fm_mxcmj86ps8g1",
+        "title": "项目情况统计（每周更新）",
+        "desc": "",
+        "fields": [
+          {
+            "id": "fl_mxcmd2wr8m7j",
+            "type": "text",
+            "label": "项目",
+            "options": []
+          },
+          {
+            "id": "fl_mxcmd9ubqtvk",
+            "type": "text",
+            "label": "周",
+            "options": []
+          },
+          {
+            "id": "fl_mxcmewpkkv3o",
+            "type": "select",
+            "label": "分类",
+            "options": [
+              "需求",
+              "维护"
+            ]
+          },
+          {
+            "id": "fl_mxcmfyrzt0ta",
+            "type": "number",
+            "label": "总任务数",
+            "options": []
+          },
+          {
+            "id": "fl_mxcmg3a1433y",
+            "type": "number",
+            "label": "已完成",
+            "options": []
+          },
+          {
+            "id": "fl_mxcmh4dwqggr",
+            "type": "number",
+            "label": "开发测试中",
+            "options": []
+          },
+          {
+            "id": "fl_mxcmhpl0fnc9",
+            "type": "number",
+            "label": "已完成测试（待投产）",
+            "options": []
+          },
+          {
+            "id": "fl_mxcmj537xdl4",
+            "type": "text",
+            "label": "进度",
+            "options": []
+          },
+          {
+            "id": "fl_mxcmjohd817l",
+            "type": "date",
+            "label": "最后更新时间",
+            "options": []
+          }
+        ],
+        "editors": [],
+        "status": "open",
+        "createdBy": "admin",
+        "createdAt": 1796608869937,
+        "records": [
+          {
+            "id": "fr_mxcmoakfogu9",
+            "values": {
+              "fl_mxcmd2wr8m7j": "贷款一期",
+              "fl_mxcmd9ubqtvk": "2026/12/7-2026/12/11",
+              "fl_mxcmewpkkv3o": "需求",
+              "fl_mxcmfyrzt0ta": 49,
+              "fl_mxcmg3a1433y": 1,
+              "fl_mxcmh4dwqggr": 2,
+              "fl_mxcmhpl0fnc9": 0,
+              "fl_mxcmj537xdl4": "2%",
+              "fl_mxcmjohd817l": "2026-12-07"
+            },
+            "createdBy": "admin",
+            "createdAt": 1796609106303,
+            "updatedAt": 1796609232850
+          }
+        ]
+      },
+      {
+        "id": "fm_mx5pnujzkda4",
+        "title": "投产清单",
+        "desc": "",
+        "fields": [
+          {
+            "id": "fl_mx5plbhlsh0b",
+            "type": "select",
+            "label": "类型",
+            "options": [
+              "表",
+              "存储过程",
+              "sh脚本",
+              "其他"
+            ]
+          },
+          {
+            "id": "fl_mx5pmfzrmcss",
+            "type": "select",
+            "label": "操作",
+            "options": [
+              "更新",
+              "新增"
+            ]
+          },
+          {
+            "id": "fl_mx5pn2wcnfje",
+            "type": "text",
+            "label": "对象名（如：表名/程序名）",
+            "options": []
+          },
+          {
+            "id": "fl_mx5q0g9t7egx",
+            "type": "text",
+            "label": "投产文件（含目录）",
+            "options": []
+          }
+        ],
+        "editors": [],
+        "status": "open",
+        "createdBy": "admin",
+        "createdAt": 1796190861167,
+        "records": [
+          {
+            "id": "fr_mx5pphsr5xxr",
+            "values": {
+              "fl_mx5plbhlsh0b": "存储过程",
+              "fl_mx5pmfzrmcss": "更新",
+              "fl_mx5pn2wcnfje": "t_omnn_jion",
+              "fl_mx5q0g9t7egx": "/data/rrmms/20261202/tables/t_omnn_jion.ddl"
+            },
+            "createdBy": "admin",
+            "createdAt": 1796190937947,
+            "updatedAt": 1796191603831
+          },
+          {
+            "id": "fr_mx5pt543wehn",
+            "values": {
+              "fl_mx5plbhlsh0b": "sh脚本",
+              "fl_mx5pmfzrmcss": "更新",
+              "fl_mx5pn2wcnfje": "sh_admin_batch.sh",
+              "fl_mx5q0g9t7egx": "/data/rrmms/20261202/sh_admin_batch.sh"
+            },
+            "createdBy": "admin",
+            "createdAt": 1796191108131,
+            "updatedAt": 1796191568935
+          }
+        ]
+      }
+    ],
+    "_reqSel": []
+  }
+}
